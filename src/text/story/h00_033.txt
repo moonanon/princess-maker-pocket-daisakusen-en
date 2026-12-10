@@ -1,0 +1,831 @@
+;Part 3: Hard course
+;Opening (at home)
+;Narrator
+#001
+$MPLAY(19)
+$FDIN()
+$TMLD(5)
+$PAUSE
+$FCl(2,2)
+$WIND(1)
+At last, the fateful day drew near.
+$PAUSE
+Will your daughter, %2, become a human princess as she hopes?
+$PAUSE
+$WIND(1,O)
+$WIND(0)
+;Lisa
+I'm off, Father!
+$XASTART(17,6)
+$PAUSE
+$WIND(0,O)
+$WIND(1)
+$XASTART(99,0)
+;Narrator
+Never minding your worries, %2 dashed off into the castle town, as cheerful as ever.
+$PAUSE
+$FDOUT()
+$PAUSE
+;$GETCHR(0)
+
+$FDIN()
+$TMLD(9)
+$PAUSE
+$FCl(2,2)
+$VWAIT(1)
+$WIND(3)
+;Lisa vs Faery Queen (outskirts)
+;Faery Queen
+You have grown quite used to the human world, I see.
+$XASTART(36,14)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+Huh? Is that Her Majesty's voice?
+$XASTART(17,7)
+$PAUSE
+$WIND(0,O)
+$FClC(3)
+$FCr(11,11)
+$VWAIT(1)
+$WIND(3)
+;Faery Queen
+Yes. ...I think it is time I tested your strength. Show me how much you have grown here in the human world.
+$XASTART(36,15)
+$PAUSE
+$WIND(0)
+;Lisa (tense)
+$FClC(5)
+Y-Yes.
+$XASTART(17,8)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(5,5)
+$WIND(3)
+;Lisa vs Wendy (street corner)
+;Wendy
+Hey, you there! Got a minute? Want to try a part-time job?
+$XASTART(23,9)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+Huh? What kind of job?
+$XASTART(17,9)
+$PAUSE
+$WIND(3)
+;Wendy
+Well, see, I'm looking for someone to test my new ice spell on...
+$XASTART(23,10)
+$PAUSE
+$WIND(0)
+;Lisa (surprised)
+$FClC(2)
+Whaaat!!
+$XASTART(17,10)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(12)
+$PAUSE
+$FCl(2,2)
+$FCr(9,9)
+$WIND(0)
+;Lisa vs Cait Sith (hut)
+;Lisa
+My, to think I'd meet Cait Sith, the cat faery, in a place like this...
+$XASTART(17,11)
+$PAUSE
+$WIND(3)
+;Cait Sith
+Good day, young lady. Won't you stop for a cup of tea?
+$XASTART(26,3)
+$PAUSE
+$WIND(0)
+;Lisa (happy)
+$FClC(8)
+Oh, what a lovely smell...
+$XASTART(17,12)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+What should I do? I'm in a hurry, though...
+$XASTART(17,13)
+$PAUSE
+$WIND(3)
+;Cait Sith
+Now, now, don't say that.
+$XASTART(26,4)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(8,8)
+$WIND(3)
+;Lisa vs Dragon Youth (street corner)
+;Dragon Youth (human form, tense)
+M-Miss! It's been so long!
+$XASTART(30,5)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+Huh? Who are you again?
+$XASTART(17,14)
+$PAUSE
+$WIND(3)
+;Dragon Youth (human form, tense)
+I'm the dragon from the valley checkpoint!
+$XASTART(30,6)
+$PAUSE
+$WIND(0)
+;Lisa
+$FClC(1)
+And what does a dragon want with a human like me?
+$XASTART(17,15)
+$PAUSE
+$WIND(3)
+;Dragon Youth (human form, tense)
+M-M-Miss!! P-Please marry me!!
+$XASTART(30,7)
+$PAUSE
+$WIND(0)
+;Lisa (surprised)
+$FClC(2)
+...Huh?
+$XASTART(18,0)
+$PAUSE
+$WIND(3)
+;Dragon Youth (human form, tense)
+I'm sorry about that time! I've learned my lesson.
+$XASTART(30,8)
+$PAUSE
+$WIND(3)
+But ever since then, I haven't been able to stop thinking about you, miss...
+$XASTART(30,9)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$WIND(1)
+;Branch event 4
+;Narrator
+$EVENT(17)
+The road splits in two. It looks as though either way leads to the castle...
+$PAUSE
+Which way will you go?
+;	$WIND(1,O)
+;Right road -> F
+;Left road -> G
+$PAUSE
+$SETMENU(2,Right road,Left road)
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(002)
+IF(1)
+	$J(003)
+
+#002
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(0,0)
+$WIND(3)
+;F:
+;Lisa vs Maria (street corner)
+;Maria
+Hold it. I won't let you go any further.
+$XASTART(5,13)
+$PAUSE
+$WIND(0)
+;Lisa (doubtful)
+$FClC(4)
+Are you trying to get in my way?
+$XASTART(18,1)
+$PAUSE
+$WIND(3)
+;Maria (tense)
+$FCrC(5)
+That's right. Sorry, but turn back.
+$XASTART(5,15)
+$PAUSE
+$WIND(0)
+;Lisa (tense)
+$FClC(5)
+Looks like we'll have to settle this.
+$XASTART(18,2)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(14,14)
+$WIND(3)
+;Lisa vs Charmy (street corner)
+;Charmy
+Do you... not like me?
+$XASTART(29,10)
+$PAUSE
+$WIND(0)
+;Lisa
+Huh? N-No, that's not true.
+$XASTART(18,5)
+$PAUSE
+$WIND(3)
+;Charmy
+I'm so glad! You know, I've come to really like you.
+$XASTART(29,11)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+...Huh?
+$XASTART(18,6)
+$PAUSE
+$WIND(3)
+;Charmy
+I want us to be closer... So I'm going to teach you every technique I know!
+$XASTART(29,12)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$WIND(1)
+;Branch event 5
+;Narrator
+$EVENT(17)
+Once again the road splits in two. Again, it looks as though either way leads to the castle...
+$PAUSE
+Which way will you go?
+;	$WIND(1,O)
+;Right road -> H
+;Left road -> I
+$PAUSE
+$SETMENU(2,Right road,Left road)
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(008)
+IF(1)
+	$J(009)
+
+#003
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(1,1)
+$WIND(3)
+;G:
+;Lisa vs Olive (street corner)
+;Olive
+I'm sorry, but I can't let you through here.
+$XASTART(7,0)
+$PAUSE
+$WIND(0)
+;Lisa
+You have no right to get in my way!
+$XASTART(18,3)
+$PAUSE
+$WIND(3)
+;Olive
+I'm only doing my best for my beloved Father!
+$XASTART(13,7)
+$PAUSE
+$WIND(0)
+;Lisa
+So am I!
+$XASTART(18,4)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$XASTART(99,0)
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(7,7)
+$WIND(3)
+;Lisa vs Marcia (street corner)
+;Marcia
+Um...
+$XASTART(33,0)
+$PAUSE
+$WIND(0)
+;Lisa
+Yes?
+$XASTART(18,7)
+$PAUSE
+$WIND(3)
+;Marcia
+Excuse me...
+$XASTART(33,1)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+What can I do for you?
+$XASTART(18,8)
+$PAUSE
+$WIND(3)
+;Marcia
+Well, um...
+$XASTART(33,2)
+$PAUSE
+$WIND(0)
+;Lisa
+$FClC(1)
+Yes? Yes?
+$XASTART(18,9)
+$PAUSE
+$WIND(3)
+;Marcia (troubled)
+$FCrC(2)
+Oh, I just can't talk to someone I don't know. Then there's only one thing for it...
+$XASTART(33,3)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+Whaaat?
+$XASTART(18,10)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+;$FCl(2,2)
+$WIND(1)
+;Branch event 6
+;Narrator
+$EVENT(17)
+Once again the road splits in two. Again, it looks as though either way leads to the castle...
+$PAUSE
+Which way will you go?
+;	$WIND(1,O)
+$PAUSE
+$SETMENU(2,Right road,Left road)
+;Right road -> J
+;Left road -> K
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(006)
+IF(1)
+	$J(007)
+
+#006
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(13,13)
+$WIND(3)
+;H:
+;Lisa vs Cheer (street corner)
+;Cheer
+You're such a nice person. I think I've come to like you.
+$XASTART(28,10)
+$PAUSE
+$WIND(0)
+;Lisa
+...Huh?
+$XASTART(18,11)
+$PAUSE
+$WIND(3)
+;Cheer
+I've decided! Let's be best friends! Starting today!
+$XASTART(28,11)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+Huh? ...Best friends?
+$XASTART(18,12)
+$PAUSE
+$WIND(3)
+;Cheer
+Wonderful! I've always wanted a true friend.
+$XASTART(28,12)
+$PAUSE
+Here's a gift from me!
+$XASTART(28,13)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(010)
+
+#007
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(15,15)
+$WIND(3)
+;I:
+;Lisa vs Humming (street corner)
+;Humming
+Making music with you is more fun than anything.
+$XASTART(32,8)
+$PAUSE
+$WIND(0)
+;Lisa
+Oh, me too, actually. Maybe we get along better than I thought.
+$XASTART(18,13)
+$PAUSE
+$WIND(3)
+;Humming
+Right? So... I hereby declare that I'm going to be your best friend!
+$XASTART(32,9)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+Huh...
+$XASTART(18,14)
+$PAUSE
+$WIND(3)
+;Humming
+Okay? Please? Can't I?
+$XASTART(32,10)
+$PAUSE
+$WIND(0)
+;Lisa (happy)
+$FClC(8)
+Sure, okay.
+$XASTART(18,15)
+$PAUSE
+$WIND(3)
+;Humming
+Then, for my dearest friend, I give you my song.
+$XASTART(32,11)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(010)
+
+#008
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(4,4)
+$WIND(3)
+;J:
+;Lisa vs Anita (street corner)
+;Anita
+You there, girl. I can tell you're a fighter of some renown. I am Anita, and I challenge you to a bout!
+$XASTART(21,12)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+Wh-What do I do? A street duel, in a place like this...
+$XASTART(19,0)
+$PAUSE
+$WIND(3)
+;Anita
+Hmph! Has cowardice seized your heart?
+$XASTART(21,13)
+$PAUSE
+$WIND(0)
+;Lisa (angry)
+$FClC(9)
+What did you say!?
+$XASTART(19,1)
+$PAUSE
+;Lisa (tense)
+$FClC(5)
+...Very well. Have at you!
+$XASTART(19,2)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(010)
+
+#009
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(6,6)
+$WIND(3)
+;K:
+;Lisa vs Patricia (street corner)
+;Patricia
+You there. Yes, you.
+$XASTART(31,4)
+$PAUSE
+$WIND(0)
+;Lisa
+Yes? What is it?
+$XASTART(19,3)
+$PAUSE
+$WIND(3)
+;Patricia
+Hmph, just as I thought... Hohoho... Ohohohoho!
+$XASTART(31,5)
+$PAUSE
+$WIND(0)
+;Lisa (doubtful)
+$FClC(4)
+What's so funny?
+$XASTART(19,4)
+$PAUSE
+$WIND(3)
+;Patricia (laughing)
+$FCrC(2)
+Ohohoho... I-I can't breathe... Hee... hee...!
+$XASTART(31,6)
+$PAUSE
+A girl like you, become a princess? Don't make me laugh!
+$XASTART(31,7)
+$PAUSE
+$WIND(0)
+;Lisa (angry)
+$FClC(9)
+What's that? Are you picking a fight with me!?
+$XASTART(19,5)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+#010
+$MPLAY(19)
+$FDIN()
+$TMLD(15)
+$PAUSE
+$FCl(2,2)
+$FCr(16,16)
+$WIND(3)
+;Lisa vs Prince (castle)
+;Young man
+Hello there, young lady.
+$XASTART(35,11)
+$PAUSE
+$WIND(0)
+;Lisa
+Oh? What is it?
+$XASTART(19,6)
+$PAUSE
+$WIND(3)
+;Young man
+You must be the new girl Lady Rose sent to work here.
+$XASTART(35,12)
+$PAUSE
+;Adochi
+$WIND(3,O)
+$FCs(19,19)
+$FCs(L)
+$VWAIT(1)
+$WIND(3)
+Your Highness, what is the matter? Has this person done something?
+$XASTART(20,3)
+$PAUSE
+$WIND(3,O)
+;Lisa (surprised)
+$FCs(S)
+$FClC(2)
+$VWAIT(1)
+$WIND(0)
+You're... the prince...?
+$XASTART(19,7)
+$PAUSE
+$WIND(3)
+;Young man
+...Hmm. She has very bright eyes.
+$XASTART(35,13)
+$PAUSE
+$FCs(O)
+Would you grant me a match?
+$XASTART(35,14)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(2)
+
+$MPLAY(14)
+$FDIN()
+$TMLD(15)
+$PAUSE
+$FCl(2,2)
+$FCr(16,16)
+$WIND(3)
+;After the battle
+;Prince
+Splendid. I have never met a young lady as beautiful and as clever as you.
+$XASTART(35,4)
+$PAUSE
+$WIND(0)
+;Lisa (shy)
+$FClC(6)
+Thank you very much, Your Highness.
+$XASTART(19,8)
+$PAUSE
+$WIND(3)
+;Prince
+This is sudden, but... would you become my wife?
+$XASTART(35,5)
+$PAUSE
+$WIND(0)
+;Lisa (surprised)
+$FClC(2)
+Huh! W-Well, that's...
+$XASTART(19,9)
+$PAUSE
+$WIND(0,O)
+;Adochi (surprised)
+$FCs(19,19)
+$FCs(L)
+$FCsC(2)
+$VWAIT(1)
+$WIND(3)
+Your Highness, what are you saying? You are the heir to this kingdom!
+$XASTART(20,1)
+$PAUSE
+$WIND(0)
+;Prince
+Of course, I know that. A queen bears a duty second only to the king's, and not just anyone could carry it. But with abilities like hers...
+$XASTART(35,6)
+$PAUSE
+$WIND(0)
+...Besides, I want to choose my own wife, at least. Adochi, would that be so wrong?
+$XASTART(35,7)
+$PAUSE
+$FCsC(1)
+$WIND(3)
+;Adochi
+Your Highness... if you have thought it through that far, then I, Adochi, will say no more.
+$XASTART(20,2)
+$PAUSE
+$WIND(3,O)
+$WIND(3)
+$FCs(S)
+$VWAIT(1)
+$WIND(3)
+;Prince
+As you just heard, marrying me may bring you nothing but hardship. So I'm hardly in a position to propose like this, but...
+$XASTART(35,8)
+$PAUSE
+$FCs(O)
+$WIND(0)
+;Lisa (happy)
+$FClC(8)
+Your Highness... thank you so much! I'm so happy!!
+$XASTART(19,10)
+$PAUSE
+$WIND(0,O)
+$FCl(O)
+$FCr(O)
+$FDOUT()
+$PAUSE
+
+$MPLAY(14)
+$FDIN()
+$TMLD(15)
+$PAUSE
+$FCr(30,18)
+$WIND(3)
+;Ending
+;Flutter
+...And so, the young miss became a princess of the kingdom!
+$XASTART(24,5)
+$PAUSE
+$WIND(3)
+;Flutter
+Congratulations, Miss! Flutter's so glad your dream came true...
+$XASTART(24,6)
+$PAUSE
+$WIND(3)
+;(after a short pause)
+;Flutter (happy)
+$FCrC(3)
+...Huh? Master, why are you crying?
+$XASTART(24,7)
+$PAUSE
+$FDOUT()
+$PAUSE
+$END(11)

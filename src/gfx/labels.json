@@ -1,0 +1,1435 @@
+{
+ "H00_021a9d8_4.png": {
+  "text": "Normal",
+  "style": "pink"
+ },
+ "H00_021b1d8_4.png": {
+  "text": "Easy",
+  "style": "pink"
+ },
+ "H00_021b9d8_4.png": {
+  "text": "Hard",
+  "style": "pink"
+ },
+ "H00_021c1d8_4.png": {
+  "text": "Mono",
+  "style": "pink"
+ },
+ "H00_021c9d8_4.png": {
+  "text": "Stereo",
+  "style": "pink"
+ },
+ "H00_01a61d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   50,
+   228,
+   13
+  ],
+  "pt": 9,
+  "texts": [
+   [
+    20,
+    54,
+    "PM1 Girl"
+   ],
+   [
+    113,
+    54,
+    "Faery Girl"
+   ],
+   [
+    202,
+    54,
+    "PM2 Girl"
+   ]
+  ]
+ },
+ "H00_01f71d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   168,
+   83
+  ],
+  "pt": 10,
+  "ink": "#736A62",
+  "edge": "#DEDED5",
+  "texts": [
+   [
+    20,
+    2,
+    "Story"
+   ],
+   [
+    20,
+    14,
+    "Mode"
+   ],
+   [
+    82,
+    2,
+    "League"
+   ],
+   [
+    82,
+    14,
+    "Mode"
+   ],
+   [
+    143,
+    2,
+    "VS"
+   ],
+   [
+    143,
+    14,
+    "Mode"
+   ],
+   [
+    20,
+    60,
+    "Endless"
+   ],
+   [
+    20,
+    72,
+    "Mode"
+   ],
+   [
+    82,
+    66,
+    "Rules"
+   ],
+   [
+    144,
+    66,
+    "Options"
+   ]
+  ]
+ },
+ "H00_01cc9d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   196,
+   87
+  ],
+  "pt": 14,
+  "ink": "#392910",
+  "edge": "#ACA49C",
+  "texts": [
+   [
+    97,
+    1,
+    "Normal"
+   ],
+   [
+    30,
+    71,
+    "Easy"
+   ],
+   [
+    164,
+    71,
+    "Hard"
+   ]
+  ]
+ },
+ "H00_01b01d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   220,
+   96
+  ],
+  "pt": 9,
+  "ink": "#736A62",
+  "edge": "#DEDED5",
+  "texts": [
+   [
+    63,
+    1,
+    "First to"
+   ],
+   [
+    63,
+    13,
+    "1 Point"
+   ],
+   [
+    156,
+    1,
+    "First to"
+   ],
+   [
+    156,
+    13,
+    "2 Points"
+   ],
+   [
+    22,
+    70,
+    "First to"
+   ],
+   [
+    22,
+    82,
+    "3 Points"
+   ],
+   [
+    110,
+    70,
+    "First to"
+   ],
+   [
+    110,
+    82,
+    "4 Points"
+   ],
+   [
+    197,
+    70,
+    "First to"
+   ],
+   [
+    197,
+    82,
+    "5 Points"
+   ]
+  ]
+ },
+ "H00_01b41d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   156,
+   84
+  ],
+  "pt": 9,
+  "ink": "#080808",
+  "edge": "#E6D5BD",
+  "texts": [
+   [
+    22,
+    0,
+    "Easy"
+   ],
+   [
+    77,
+    0,
+    "Normal"
+   ],
+   [
+    132,
+    0,
+    "Hard"
+   ],
+   [
+    50,
+    0,
+    "/"
+   ],
+   [
+    104,
+    0,
+    "/"
+   ],
+   [
+    22,
+    17,
+    "Stereo"
+   ],
+   [
+    77,
+    17,
+    "Mono"
+   ],
+   [
+    50,
+    17,
+    "/"
+   ],
+   [
+    22,
+    54,
+    "Voice"
+   ],
+   [
+    77,
+    54,
+    "Text"
+   ],
+   [
+    132,
+    54,
+    "Both"
+   ],
+   [
+    50,
+    54,
+    "/"
+   ],
+   [
+    104,
+    54,
+    "/"
+   ],
+   [
+    22,
+    73,
+    "On"
+   ],
+   [
+    77,
+    73,
+    "Off"
+   ],
+   [
+    50,
+    73,
+    "/"
+   ]
+  ]
+ },
+ "H00_01fb9d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   60,
+   120
+  ],
+  "pt": 10,
+  "ink": "#08EEF6",
+  "edge": "#104141",
+  "texts": [
+   [
+    30,
+    2,
+    "Difficulty"
+   ],
+   [
+    30,
+    19,
+    "Sound"
+   ],
+   [
+    30,
+    36,
+    "Controller"
+   ],
+   [
+    30,
+    55,
+    "Dialogue"
+   ],
+   [
+    30,
+    73,
+    "Offset"
+   ],
+   [
+    30,
+    91,
+    "Mem. Card"
+   ],
+   [
+    30,
+    107,
+    "Extras"
+   ]
+  ]
+ },
+ "H00_0368800_8.png": {
+  "style": "overlay",
+  "clear": [
+   4,
+   4,
+   176,
+   24
+  ],
+  "bg": "#EEEEF6",
+  "font": "Noto-Sans-CJK-JP-Regular",
+  "pt": 11,
+  "ink": "#000008",
+  "edge": "#EEEEF6",
+  "texts": [
+   [
+    92,
+    9,
+    "○:Next   ×:Back   START:Return"
+   ]
+  ]
+ },
+ "H00_020f1d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   2,
+   2,
+   24,
+   13
+  ],
+  "bg": "#F6B4BD",
+  "pt": 9,
+  "ink": "#291018",
+  "edge": "#EEC5C5",
+  "texts": [
+   [
+    14,
+    4,
+    "Inv."
+   ]
+  ]
+ },
+ "H00_020f9d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   28,
+   13
+  ],
+  "pt": 9,
+  "ink": "#838383",
+  "edge": "#202020",
+  "texts": [
+   [
+    14,
+    2,
+    "Inv."
+   ]
+  ]
+ },
+ "H00_02109d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   2,
+   2,
+   24,
+   12
+  ],
+  "bg": "#F6B4BD",
+  "pt": 9,
+  "ink": "#291018",
+  "edge": "#EEC5C5",
+  "texts": [
+   [
+    14,
+    3,
+    "Norm."
+   ]
+  ]
+ },
+ "H00_02111d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   28,
+   13
+  ],
+  "pt": 9,
+  "ink": "#838383",
+  "edge": "#202020",
+  "texts": [
+   [
+    14,
+    2,
+    "Norm."
+   ]
+  ]
+ },
+ "H00_02119d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   2,
+   2,
+   48,
+   11
+  ],
+  "bg": "#F6B4BD",
+  "pt": 9,
+  "ink": "#291018",
+  "edge": "#EEC5C5",
+  "texts": [
+   [
+    26,
+    3,
+    "Off"
+   ]
+  ]
+ },
+ "H00_02121d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   48,
+   13
+  ],
+  "pt": 9,
+  "ink": "#838383",
+  "edge": "#202020",
+  "texts": [
+   [
+    24,
+    2,
+    "Off"
+   ]
+  ]
+ },
+ "H00_02129d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   2,
+   2,
+   48,
+   15
+  ],
+  "bg": "#F6B4BD",
+  "pt": 9,
+  "ink": "#291018",
+  "edge": "#EEC5C5",
+  "texts": [
+   [
+    26,
+    5,
+    "Y Invert"
+   ]
+  ]
+ },
+ "H00_02131d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   52,
+   14
+  ],
+  "pt": 9,
+  "ink": "#838383",
+  "edge": "#202020",
+  "texts": [
+   [
+    26,
+    2,
+    "Y Invert"
+   ]
+  ]
+ },
+ "H00_02139d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   2,
+   2,
+   48,
+   12
+  ],
+  "bg": "#F6B4BD",
+  "pt": 9,
+  "ink": "#291018",
+  "edge": "#EEC5C5",
+  "texts": [
+   [
+    26,
+    3,
+    "Y Normal"
+   ]
+  ]
+ },
+ "H00_02141d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   52,
+   15
+  ],
+  "pt": 9,
+  "ink": "#838383",
+  "edge": "#202020",
+  "texts": [
+   [
+    26,
+    3,
+    "Y Normal"
+   ]
+  ]
+ },
+ "H00_02181d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   2,
+   2,
+   48,
+   15
+  ],
+  "bg": "#F6B4BD",
+  "pt": 9,
+  "ink": "#291018",
+  "edge": "#EEC5C5",
+  "texts": [
+   [
+    26,
+    5,
+    "X Invert"
+   ]
+  ]
+ },
+ "H00_02189d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   52,
+   13
+  ],
+  "pt": 9,
+  "ink": "#838383",
+  "edge": "#202020",
+  "texts": [
+   [
+    26,
+    2,
+    "X Invert"
+   ]
+  ]
+ },
+ "H00_02191d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   2,
+   2,
+   48,
+   11
+  ],
+  "bg": "#F6B4BD",
+  "pt": 9,
+  "ink": "#291018",
+  "edge": "#EEC5C5",
+  "texts": [
+   [
+    26,
+    3,
+    "X Normal"
+   ]
+  ]
+ },
+ "H00_02199d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   52,
+   13
+  ],
+  "pt": 9,
+  "ink": "#838383",
+  "edge": "#202020",
+  "texts": [
+   [
+    26,
+    2,
+    "X Normal"
+   ]
+  ]
+ },
+ "H00_021e9d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   49,
+   49
+  ],
+  "pt": 11,
+  "ink": "#736A62",
+  "edge": "#DEDED5",
+  "texts": [
+   [
+    25,
+    8,
+    "1"
+   ],
+   [
+    25,
+    24,
+    "Player"
+   ]
+  ]
+ },
+ "H00_021f1d8_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   49,
+   49
+  ],
+  "pt": 11,
+  "ink": "#736A62",
+  "edge": "#DEDED5",
+  "texts": [
+   [
+    25,
+    8,
+    "2"
+   ],
+   [
+    25,
+    24,
+    "Players"
+   ]
+  ]
+ },
+ "OMAKE_098980c_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   332,
+   27
+  ],
+  "pt": 19,
+  "font": "Noto-Sans-CJK-JP-Regular",
+  "ink": "#CD3973",
+  "edge": "#F6CDDE",
+  "strokew": 1,
+  "texts": [
+   [
+    38,
+    2,
+    "○:Next"
+   ],
+   [
+    133,
+    2,
+    "×:Back"
+   ],
+   [
+    262,
+    2,
+    "Start:Return"
+   ]
+  ]
+ },
+ "OMAKE_098780c_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   352,
+   46
+  ],
+  "pt": 19,
+  "font": "Noto-Sans-CJK-JP-Regular",
+  "ink": "#FFFFFF",
+  "edge": "#FFFFFF",
+  "strokew": 10,
+  "blur": 2.5,
+  "texts": [
+   [
+    48,
+    12,
+    "○:Next"
+   ],
+   [
+    143,
+    12,
+    "×:Back"
+   ],
+   [
+    272,
+    12,
+    "Start:Return"
+   ]
+  ]
+ },
+ "OMAKE_098b830_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    83,
+    "Cast"
+   ],
+   [
+    104,
+    100,
+    "Chisa Yokoyama"
+   ],
+   [
+    104,
+    115,
+    "Aya Hisakawa"
+   ],
+   [
+    104,
+    130,
+    "Yukana Nogami"
+   ]
+  ]
+ },
+ "OMAKE_0992030_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    52,
+    "Cast"
+   ],
+   [
+    56,
+    74,
+    "Yayoi Jinguji"
+   ],
+   [
+    56,
+    89,
+    "Chiemi Chiba"
+   ],
+   [
+    56,
+    103,
+    "Fumie Kusachi"
+   ],
+   [
+    56,
+    118,
+    "Mayumi Tanaka"
+   ],
+   [
+    56,
+    133,
+    "Kumiko Watanabe"
+   ],
+   [
+    56,
+    147,
+    "Kae Araki"
+   ],
+   [
+    56,
+    162,
+    "Akira Ishida"
+   ],
+   [
+    56,
+    176,
+    "Yukari Tamura"
+   ],
+   [
+    152,
+    74,
+    "Fujiko Takimoto"
+   ],
+   [
+    152,
+    89,
+    "Miyuki Matsushita"
+   ],
+   [
+    152,
+    103,
+    "Osamu Hosoi"
+   ],
+   [
+    152,
+    118,
+    "Maria Kawamura"
+   ],
+   [
+    152,
+    133,
+    "Miki Narahashi"
+   ],
+   [
+    152,
+    147,
+    "Michiko Neya"
+   ],
+   [
+    152,
+    162,
+    "Koji Tobe"
+   ]
+  ]
+ },
+ "OMAKE_0998830_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    34,
+    "Key Art"
+   ],
+   [
+    104,
+    48,
+    "Sachiko Shibuya"
+   ],
+   [
+    104,
+    70,
+    "Graphics"
+   ],
+   [
+    104,
+    84,
+    "Yukino Jinbo"
+   ],
+   [
+    104,
+    105,
+    "Coloring"
+   ],
+   [
+    104,
+    120,
+    "Miho Tsuchiya"
+   ],
+   [
+    104,
+    141,
+    "Graphics Assistants"
+   ],
+   [
+    104,
+    155,
+    "Mitsumi Senzaki"
+   ],
+   [
+    104,
+    170,
+    "Risa Kaneda"
+   ],
+   [
+    104,
+    184,
+    "Michiko Kawabata"
+   ],
+   [
+    104,
+    199,
+    "Sachiko Norizuki"
+   ]
+  ]
+ },
+ "OMAKE_099f030_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    34,
+    "Production Manager"
+   ],
+   [
+    104,
+    46,
+    "Satoshi Noto"
+   ],
+   [
+    104,
+    81,
+    "Publicity"
+   ],
+   [
+    104,
+    93,
+    "Asami Kaneko"
+   ],
+   [
+    104,
+    107,
+    "Keita Yanase"
+   ],
+   [
+    104,
+    141,
+    "Legal Affairs"
+   ],
+   [
+    104,
+    154,
+    "Eiko Shiraishi"
+   ],
+   [
+    104,
+    187,
+    "Manual"
+   ],
+   [
+    104,
+    200,
+    "Ryoko Imazato"
+   ]
+  ]
+ },
+ "OMAKE_09a5830_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    52,
+    "Testing"
+   ],
+   [
+    104,
+    72,
+    "Satoshi Suzuki"
+   ],
+   [
+    104,
+    86,
+    "Yoko Takafuji"
+   ],
+   [
+    104,
+    101,
+    "(NINELIVES)"
+   ],
+   [
+    56,
+    132,
+    "Takeshi Yoshino"
+   ],
+   [
+    56,
+    147,
+    "Naoaki Shinbo"
+   ],
+   [
+    56,
+    162,
+    "Naoki Sagawa"
+   ],
+   [
+    56,
+    176,
+    "Akiko Takeuchi"
+   ],
+   [
+    152,
+    132,
+    "Masao Yanagi"
+   ],
+   [
+    152,
+    147,
+    "Daisuke Hara"
+   ],
+   [
+    152,
+    162,
+    "Mizuki Kishiro"
+   ],
+   [
+    152,
+    176,
+    "Katsutoshi Shimizu"
+   ]
+  ]
+ },
+ "OMAKE_09ac030_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    48,
+    "Recording Studios"
+   ],
+   [
+    104,
+    64,
+    "Tokyo Rokuon"
+   ],
+   [
+    104,
+    78,
+    "FM Sounds"
+   ],
+   [
+    104,
+    125,
+    "Recording Support"
+   ],
+   [
+    104,
+    140,
+    "Arts Vision"
+   ],
+   [
+    104,
+    180,
+    "Music"
+   ],
+   [
+    104,
+    194,
+    "Masahiro Kajihara"
+   ]
+  ]
+ },
+ "OMAKE_09b2830_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    55,
+    "Opening Theme"
+   ],
+   [
+    104,
+    78,
+    "\"Pocket Operation Theme"
+   ],
+   [
+    104,
+    93,
+    "~Mission in the"
+   ],
+   [
+    104,
+    108,
+    "Little Pocket~\""
+   ],
+   [
+    104,
+    131,
+    "Lyrics: Nao Nemuta"
+   ],
+   [
+    104,
+    145,
+    "Music: Masahiro Kajihara"
+   ],
+   [
+    104,
+    160,
+    "Vocals: Peach Angel"
+   ],
+   [
+    104,
+    174,
+    "Ami Shizuki, Rio Nanase"
+   ],
+   [
+    104,
+    189,
+    "Kanoko Koike"
+   ]
+  ]
+ },
+ "OMAKE_09b9030_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    33,
+    "Sound Producer"
+   ],
+   [
+    104,
+    47,
+    "Hiroshi Fukuda (Hormone)"
+   ],
+   [
+    104,
+    71,
+    "Opening Sound Director"
+   ],
+   [
+    104,
+    84,
+    "Keiichi Shiraishi (Hormone)"
+   ],
+   [
+    104,
+    109,
+    "Recording Studio"
+   ],
+   [
+    104,
+    124,
+    "STUDIO Felix  Apr. 1998"
+   ],
+   [
+    104,
+    148,
+    "Mixing Engineer"
+   ],
+   [
+    104,
+    160,
+    "Masahiko Konno (SONATA CLUB)"
+   ],
+   [
+    104,
+    186,
+    "Assistant Engineers"
+   ],
+   [
+    104,
+    199,
+    "Katsumi Sato, Koji Oshima"
+   ]
+  ]
+ },
+ "OMAKE_09bf830_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    61,
+    "Opening Animation Staff"
+   ],
+   [
+    104,
+    84,
+    "Director"
+   ],
+   [
+    104,
+    98,
+    "Jun Tamaya"
+   ],
+   [
+    104,
+    122,
+    "Key Animation"
+   ],
+   [
+    104,
+    137,
+    "Yusuke Yoshigaki"
+   ],
+   [
+    104,
+    150,
+    "(GAINAX)"
+   ],
+   [
+    104,
+    172,
+    "Akiko Ito"
+   ]
+  ]
+ },
+ "OMAKE_09c6030_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    38,
+    "Programming"
+   ],
+   [
+    104,
+    54,
+    "Kazuhiko Maeda, Akira Omi"
+   ],
+   [
+    104,
+    67,
+    "(WillLink)"
+   ],
+   [
+    104,
+    86,
+    "Support"
+   ],
+   [
+    104,
+    103,
+    "Yukinori Kikuchi, Yuji Ogawa"
+   ],
+   [
+    104,
+    117,
+    "Shigeki Kageyama (WillLink)"
+   ],
+   [
+    104,
+    148,
+    "Yoshikatsu Matsuki (Free Design)"
+   ],
+   [
+    104,
+    173,
+    "Takahiro Nogi, Keiichi Eda"
+   ],
+   [
+    104,
+    188,
+    "(NINELIVES)"
+   ]
+  ]
+ },
+ "OMAKE_09cc830_4.png": {
+  "style": "overlay",
+  "clear": [
+   0,
+   0,
+   208,
+   240
+  ],
+  "pt": 10,
+  "font": "Liberation-Sans",
+  "ink": "#FFFFFF",
+  "edge": "#ACACAC",
+  "strokew": 0.3,
+  "texts": [
+   [
+    104,
+    65,
+    "Producers"
+   ],
+   [
+    104,
+    77,
+    "Takami Akai"
+   ],
+   [
+    104,
+    89,
+    "Koichiro Ota"
+   ],
+   [
+    104,
+    114,
+    "Director"
+   ],
+   [
+    104,
+    126,
+    "Kana Honma"
+   ],
+   [
+    104,
+    155,
+    "Character Design"
+   ],
+   [
+    104,
+    168,
+    "Takami Akai"
+   ]
+  ]
+ }
+}

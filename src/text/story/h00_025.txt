@@ -1,0 +1,239 @@
+;Princess Maker
+;Pocket Operation
+;Scenario: Princess Maker
+;○○○ is the daughter's name
+;Part 1: Easy course
+;Opening (image)
+;Narrator
+
+#001
+$MPLAY(16)
+$FDIN()
+$TMLD(0)
+$PAUSE
+$WIND(1)
+This is a tale from the days after the long war, when the survivors had at last begun working in earnest to rebuild the kingdom.
+$PAUSE
+Now, one young girl was about to take her first step into a new life.
+$PAUSE
+That girl, %0, was small and delicate, yet she had a rare gift: she could give your heart courage.
+$PAUSE
+Things were awkward between the two of you at first, but you soon became a true father and daughter.
+$PAUSE
+Under your care, %0 grew up happy and healthy, taking lessons and working part-time jobs.
+$PAUSE
+Then, one day...
+$PAUSE
+$WIND(1,O)
+$FDOUT()
+$PAUSE
+
+;Maria vs Ariel (street corner)
+;Ariel
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(0,0)
+$FCr(12,12)
+$VWAIT(128)
+$WIND(3)
+Hey, you there!
+$XASTART(22,0)
+$PAUSE
+$WIND(0)
+;Maria
+Yes? What is it?
+$XASTART(0,0)
+$PAUSE
+;Ariel
+$WIND(3)
+The martial arts school in town is taking on new students right now. How about it?
+$XASTART(22,1)
+$PAUSE
+;Maria (troubled)
+$FClC(7)
+$WIND(0)
+How about it? Well, I don't know...
+$XASTART(0,1)
+$PAUSE
+;Ariel
+$WIND(3)
+You look like a natural. Why not try a trial lesson?
+$XASTART(22,2)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Maria vs Patricia (uptown)
+;Patricia
+$MPLAY(19)
+$FDIN()
+$TMLD(8)
+$PAUSE
+$FCl(0,0)
+$FCr(6,6)
+$VWAIT(128)
+$WIND(3)
+Oh? And what do you want?
+$XASTART(31,0)
+$PAUSE
+;Maria
+$WIND(0)
+Oh, no, I didn't come here to see you in particular.
+$XASTART(0,2)
+$PAUSE
+;Patricia
+$WIND(3)
+This is no place for a common girl like you.
+$XASTART(31,1)
+$PAUSE
+;Maria (sad)
+$FClC(10)
+$WIND(0)
+...
+$XASTART(0,3)
+$PAUSE
+;Patricia
+$WIND(3)
+W-What? There's no need to cry! I only said what's true!
+$XASTART(31,2)
+$PAUSE
+;Patricia
+$WIND(3)
+Why, it looks as if I've been bullying the weak. That would be distasteful...
+$XASTART(31,3)
+$PAUSE
+;Maria (sad)
+$WIND(0)
+But you did! You DID bully the weak!
+$XASTART(0,4)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Maria vs Faery Queen (outskirts)
+;Faery Queen
+$MPLAY(19)
+$FDIN()
+$TMLD(9)
+$PAUSE
+$FCl(0,0)
+$VWAIT(128)
+$WIND(3)
+Wait a moment...
+$XASTART(36,0)
+$PAUSE
+;Maria (puzzled)
+$FClC(3)
+$WIND(0)
+Oh? What's this...?
+$XASTART(0,5)
+$PAUSE
+$WIND(0,O)
+$FClC(3)
+$FCr(11,11)
+$VWAIT(128)
+;Faery Queen
+$WIND(3)
+If you wish to go any further, you must first hear what I have to say.
+$XASTART(36,1)
+$PAUSE
+;Maria (surprised)
+$FClC(2)
+$WIND(0)
+Who... who are you?
+$XASTART(0,6)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(2)
+
+;After the battle
+;Faery Queen
+$MPLAY(19)
+$FDIN()
+$TMLD(9)
+$PAUSE
+$FCl(0,0)
+$FCr(11,11)
+$VWAIT(128)
+$WIND(3)
+Mm... well done. You should be able to go on to the next level... the next course...
+$XASTART(36,2)
+$PAUSE
+;Maria (puzzled)
+$FClC(3)
+$WIND(0)
+Huh? What do you mean?
+$XASTART(0,7)
+$PAUSE
+;Faery Queen
+$WIND(3)
+That is to say... you may yet become a princess.
+$XASTART(36,3)
+$PAUSE
+;Maria (puzzled)
+$WIND(0)
+A princess!? What are you talking about?
+$XASTART(0,8)
+$PAUSE
+;Faery Queen
+$WIND(3)
+Now then, do your best. Farewell...
+$XASTART(36,4)
+$PAUSE
+$FCr(O)
+$WIND(3,O)
+$VWAIT(128)
+;Maria (surprised)
+$FClC(2)
+$WIND(0)
+Huh? Wait, please!
+$XASTART(0,9)
+$PAUSE
+;Maria (puzzled)
+$FClC(3)
+$WIND(0)
+...Oh... she's gone...
+$XASTART(0,10)
+$PAUSE
+;Maria (doubtful)
+$FClC(4)
+$WIND(0)
+...Me, a princess...?
+$XASTART(0,11)
+$PAUSE
+$XASTART(99,0)
+;Narrator
+$FCl(O)
+$WIND(0,O)
+$WIND(3,O)
+$WIND(1)
+And so...
+$PAUSE
+%0 received a prophecy from the Faery Queen, who happened to be passing by, and came to hold a dream far beyond her reach.
+$PAUSE
+But could she ever truly become a princess?
+$PAUSE
+$WIND(1,O)
+$ACTLOAD(30)
+$FDOUT()
+$PAUSE
+$END(0)

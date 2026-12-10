@@ -1,0 +1,839 @@
+;Princess Maker
+;Pocket Operation
+;Scenario: Princess Maker
+;○○○ is the daughter's name
+;Part 3: Hard course
+;Opening (at home)
+#001
+$MPLAY(19)
+$FDIN()
+$TMLD(3)
+$PAUSE
+$FCl(0,0)
+$WIND(1)
+;Narrator
+At last, the fateful day drew near.
+$PAUSE
+Will your daughter, %0, become a princess as she hopes?
+$PAUSE
+$WIND(1,O)
+$WIND(0)
+;Maria
+I'm off, Father!
+$XASTART(3,8)
+$PAUSE
+$WIND(0,O)
+$WIND(1)
+$XASTART(99,0)
+;Narrator
+Never minding your worries, %0 dashed off into the castle town, as cheerful as ever.
+$PAUSE
+$WIND(1,O)
+$FDOUT()
+$PAUSE
+
+$FDIN()
+$TMLD(9)
+$PAUSE
+$FCl(0,0)
+$FCr(11,11)
+$WIND(3)
+;Maria vs Faery Queen (outskirts)
+;Faery Queen
+You have grown a great deal, I see.
+$XASTART(36,5)
+$PAUSE
+$WIND(0)
+;Maria (surprised)
+$FClC(2)
+Oh! You're the Faery Queen!
+$XASTART(3,9)
+$PAUSE
+$WIND(3)
+;Faery Queen
+I wish to test your strength, to see whether you are worthy of being a true princess.
+$XASTART(36,6)
+$PAUSE
+$WIND(0)
+;Maria (tense)
+$FClC(5)
+Y-Yes, I understand. I'll do my best.
+$XASTART(3,10)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(0,0)
+$FCr(5,5)
+$WIND(3)
+;Maria vs Wendy (street corner)
+;Wendy
+Won't you buy a throwing pot? Fire bombs, fresh today!
+$XASTART(23,0)
+$PAUSE
+$WIND(0)
+;Maria (puzzled)
+$FClC(3)
+Huh?
+$XASTART(3,11)
+$PAUSE
+$WIND(3)
+;Wendy
+If I don't sell these soon, I can't go home... Please, buy a throwing pot!
+$XASTART(23,1)
+$PAUSE
+$WIND(0)
+;Maria (troubled)
+$FClC(7)
+B-But I'm not planning to go off on a warrior's training journey, so I don't need one.
+$XASTART(3,12)
+$PAUSE
+$WIND(3)
+;Wendy
+Oh, I see. I guess there's no such thing as easy money, huh?
+$XASTART(23,2)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(12)
+$PAUSE
+$FCl(0,0)
+$FCr(9,9)
+$WIND(0)
+;Maria vs Cait Sith (hut)
+;Maria (puzzled)
+$FClC(3)
+My, to think I'd meet Cait Sith, the cat faery, in a place like this...
+$XASTART(3,13)
+$PAUSE
+$WIND(3)
+;Cait Sith
+Good day, young lady. Won't you stop for a cup of tea?
+$XASTART(26,3)
+$PAUSE
+$WIND(0)
+;Maria (torn)
+$FClC(12)
+Oh, what a lovely smell...
+$XASTART(3,14)
+$PAUSE
+;Maria (troubled)
+$FClC(7)
+What should I do? I'm in a hurry, though...
+$XASTART(3,15)
+$PAUSE
+$WIND(3)
+;Cait Sith
+Now, now, don't say that.
+$XASTART(26,4)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(0,0)
+$FCr(8,8)
+$WIND(3)
+;Maria vs Dragon Youth (street corner)
+;Dragon Youth (human form, tense)
+$FCrC(1)
+M-Miss! It's been so long!
+$XASTART(30,5)
+$PAUSE
+$WIND(0)
+;Maria (puzzled)
+$FClC(3)
+Huh? Who are you?
+$XASTART(4,0)
+$PAUSE
+$WIND(3)
+;Dragon Youth (human form, tense)
+I'm the dragon from the valley checkpoint!
+$XASTART(30,6)
+$PAUSE
+$WIND(0)
+;Maria
+$FClC(1)
+What could someone of the dragon clan want with a human like me?
+$XASTART(4,1)
+$PAUSE
+$WIND(3)
+;Dragon Youth (human form, tense)
+M-M-Miss!! P-Please marry me!!
+$XASTART(30,7)
+$PAUSE
+$WIND(0)
+;Maria (surprised)
+$FClC(2)
+...Huh?
+$XASTART(4,2)
+$PAUSE
+$WIND(3)
+;Dragon Youth (human form, tense)
+I'm sorry about that time! I've learned my lesson.
+$XASTART(30,8)
+$PAUSE
+But ever since then, I haven't been able to stop thinking about you, Miss...
+$XASTART(30,9)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$WIND(1)
+$EVENT(17)
+The road splits in two. It looks as though either way leads to the castle...
+$PAUSE
+;$WIND(1,O)
+;Branch event 4
+;Narrator
+;$WIND(1)
+Which path will you choose?
+;$WIND(1,O)
+;Right road -> F
+;Left road -> G
+$PAUSE
+$SETMENU(2,Right road,Left road)
+$PAUSE
+$WIND(1,O)
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(003)
+IF(1)
+	$J(002)
+
+#002
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(0,0)
+$FCr(1,1)
+$WIND(3)
+;F:
+;Maria vs Olive (street corner)
+;Olive
+I'm sorry, but I can't let you through here.
+$XASTART(7,0)
+$PAUSE
+$WIND(0)
+;Maria (puzzled)
+$FClC(3)
+Why? Why would you say that?
+$XASTART(4,3)
+$PAUSE
+$WIND(3)
+;Olive
+I have to become a princess, for my beloved Father.
+$XASTART(7,1)
+$PAUSE
+$WIND(0)
+;Maria (angry)
+$FClC(9)
+I have a dream too, you know! Please, don't get in my way!
+$XASTART(4,4)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(0,0)
+$FCr(7,7)
+$WIND(3)
+;Maria vs Marcia (street corner)
+;Marcia
+Um...
+$XASTART(33,0)
+$PAUSE
+$WIND(0)
+;Maria (puzzled)
+$FClC(3)
+Yes?
+$XASTART(4,9)
+$PAUSE
+$WIND(3)
+;Marcia
+Excuse me...
+$XASTART(33,1)
+$PAUSE
+$WIND(0)
+;Maria (puzzled)
+What can I do for you?
+$XASTART(4,10)
+$PAUSE
+$WIND(3)
+;Marcia
+Well, um...
+$XASTART(33,2)
+$PAUSE
+$WIND(0)
+;Maria
+$FClC(1)
+Yes.
+$XASTART(4,11)
+$PAUSE
+$WIND(3)
+;Marcia (troubled)
+$FCrC(2)
+Oh, I just can't talk to someone I don't know. Then there's only one thing for it...
+$XASTART(33,3)
+$PAUSE
+$WIND(0)
+;Maria (doubtful)
+$FClC(4)
+Wh-What are you doing? Stop it!
+$XASTART(4,12)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$WIND(1)
+$EVENT(17)
+Once again the road splits in two. Again, it looks as though either way leads to the castle...
+$PAUSE
+;$WIND(1,O)
+;Branch event 5
+;Narrator
+;$WIND(1)
+Which path will you choose?
+;$WIND(1,O)
+$PAUSE
+$SETMENU(2,Right road,Left road)
+$PAUSE
+$WIND(1,O)
+$EVENT(O)
+;Right road -> H
+;Left road -> I
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(008)
+IF(1)
+	$J(009)
+
+#003
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(0,0)
+$FCr(2,2)
+$WIND(3)
+;G:
+;Maria vs Lisa (street corner)
+;Lisa
+This is a dead end. You can't get through.
+$XASTART(14,0)
+$PAUSE
+$WIND(0)
+;Maria (doubtful)
+$FClC(4)
+Is there some kind of construction up ahead?
+$XASTART(4,5)
+$PAUSE
+$WIND(3)
+;Lisa (tense)
+$FCrC(5)
+Why don't you take another road?
+$XASTART(14,1)
+$PAUSE
+$WIND(0)
+;Maria (angry)
+$FClC(9)
+Answer my question properly!
+$XASTART(4,6)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(0,0)
+$FCr(14,14)
+$WIND(3)
+;Maria vs Charmy (street corner)
+;Charmy
+Dancing is good for your figure, too, you know.
+$XASTART(29,3)
+$PAUSE
+$WIND(0)
+;Maria (uneasy)
+$FClC(11)
+Huh? Oh... okay...
+$XASTART(4,7)
+$PAUSE
+$WIND(3)
+;Charmy
+Come on, you dance too!
+$XASTART(29,4)
+$PAUSE
+$WIND(0)
+;Maria (troubled)
+$FClC(7)
+B-But I don't have time for thiiis!
+$XASTART(4,8)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Branch event 6
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$WIND(1)
+$EVENT(17)
+Once again the road splits in two. Again, it looks as though either way leads to the castle...
+$PAUSE
+;$WIND(1,O)
+;Narrator
+;$WIND(1)
+Which path will you choose?
+$PAUSE
+$SETMENU(2,Right road,Left road)
+$PAUSE
+$WIND(1,O)
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(006)
+IF(1)
+	$J(007)
+;Right road -> J
+;Left road -> K
+
+#006
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(0,0)
+$FCr(13,13)
+$WIND(3)
+;H:
+;Maria vs Cheer (street corner)
+;Cheer (tense)
+$FCrC(3)
+Eeek! I'm going to be late!
+$XASTART(28,3)
+$PAUSE
+$WIND(0)
+;Maria (surprised)
+$FClC(2)
+Oh!
+$XASTART(4,13)
+$PAUSE
+$WIND(3)
+;	SE: thud!
+;Cheer (angry)
+$SE(4)
+$ACTLOAD(0)
+$FCrC(4)
+Owww! Watch where you're going!
+$XASTART(28,4)
+$PAUSE
+$WIND(0)
+;Maria (angry)
+$FClC(9)
+You're the one who was running without looking!
+$XASTART(4,14)
+$PAUSE
+$WIND(3)
+;Cheer (surprised)
+$FCrC(2)
+Oh no, I don't have time for this! I've got a test at school today, and I'm going to be late!
+$XASTART(28,5)
+$PAUSE
+$WIND(0)
+;Maria (angry)
+Hey, wait right there!
+$XASTART(4,15)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(010)
+
+#007
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(0,0)
+$FCr(15,15)
+$WIND(3)
+;I:
+;Maria vs Humming (street corner)
+;Humming
+Singing is wonderful, isn't it? I feel happiest when I'm singing.
+$XASTART(32,3)
+$PAUSE
+$WIND(0)
+;Maria
+Really? I don't have any talent for music, so I wouldn't know.
+$XASTART(5,0)
+$PAUSE
+$WIND(3)
+;Humming
+It isn't about talent. You sing with your heart.
+$XASTART(32,4)
+$PAUSE
+All right! Let me show you how wonderful singing can be!
+$XASTART(32,5)
+$PAUSE
+$WIND(0)
+;Maria (troubled)
+$FClC(7)
+Huh? But I have somewhere to be...
+$XASTART(5,1)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$(010)
+
+#008
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(0,0)
+$FCr(4,4)
+$WIND(3)
+;J:
+;Maria vs Anita (street corner)
+;Anita
+You there! You are the only daughter of the legendary hero. I am Anita, and I challenge you to a bout!
+$XASTART(21,2)
+$PAUSE
+$WIND(0)
+;Maria (troubled)
+$FClC(7)
+Oh dear. She looks awfully strong...
+$XASTART(5,2)
+$PAUSE
+$WIND(3)
+;Anita
+What's the matter? Has cowardice seized your heart?
+$XASTART(21,3)
+$PAUSE
+$WIND(0)
+;Maria (tense)
+$FClC(5)
+I can't bring shame on Father's name. ...Very well. Have at you!
+$XASTART(5,3)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(010)
+
+#009
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(0,0)
+$FCr(6,6)
+$WIND(3)
+;K:
+;Maria vs Patricia (street corner)
+;Patricia
+You there. Yes, you.
+$XASTART(31,4)
+$PAUSE
+$WIND(0)
+;Maria (puzzled)
+$FClC(3)
+Yes? What is it?
+$XASTART(5,4)
+$PAUSE
+$WIND(3)
+;Patricia
+Hmph, just as I thought... Hohoho... Ohohohoho!
+$XASTART(31,5)
+$PAUSE
+$WIND(0)
+;Maria (doubtful)
+$FClC(4)
+What's with her? She just started laughing out of nowhere.
+$XASTART(5,5)
+$PAUSE
+$WIND(3)
+;Patricia (laughing)
+$FCrC(2)
+Ohohoho... I-I can't breathe... Hee... hee...!
+$XASTART(31,6)
+$PAUSE
+;Patricia (laughing)
+A girl like you, become a princess? Don't make me laugh!
+$XASTART(31,7)
+$PAUSE
+$WIND(0)
+;Maria (angry)
+$FClC(9)
+That's none of your business!
+$XASTART(5,6)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+#010
+$MPLAY(19)
+$FDIN()
+$TMLD(15)
+$PAUSE
+$FCl(0,0)
+$FCr(16,16)
+$WIND(3)
+;Maria vs Prince (castle)
+;Young man
+Why, hello there.
+$XASTART(35,0)
+$PAUSE
+$WIND(0)
+;Maria (puzzled)
+$FClC(3)
+Oh? And you are...?
+$XASTART(5,7)
+$PAUSE
+$WIND(3)
+;Young man
+Unless I'm mistaken, you're the daughter of the hero who saved the kingdom?
+$XASTART(35,1)
+$PAUSE
+$WIND(0)
+;Maria
+$FClC(1)
+Yes, that's right.
+$XASTART(5,8)
+$PAUSE
+$WIND(0,O)
+$FCs(19,19)
+$FCs(L)
+;Adochi
+$VWAIT(1)
+$WIND(3)
+Your Highness, is something the matter?
+$XASTART(20,0)
+$PAUSE
+$WIND(3,O)
+;Maria (surprised)
+$FClC(3)
+$FCs(S)
+$VWAIT(1)
+$FCs(O)
+$FClC(2)
+$WIND(0)
+Huh! You're the prince?
+$XASTART(5,9)
+$PAUSE
+$WIND(3)
+;Young man
+Young lady, would you grant me a match?
+$XASTART(35,2)
+$PAUSE
+I've heard the hero taught you his "ultimate secret technique." I'd like to see it with my own eyes.
+$XASTART(35,3)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(2)
+
+$FDIN()
+$MPLAY(14)
+$TMLD(15)
+$PAUSE
+$FCl(0,0)
+$FCr(16,16)
+$WIND(3)
+;After the battle
+;Prince
+Splendid. I have never met a young lady as beautiful and as clever as you.
+$XASTART(35,4)
+$PAUSE
+$WIND(0)
+;Maria (shy)
+$FClC(6)
+Oh, n-not at all, Your Highness!
+$XASTART(5,10)
+$PAUSE
+$WIND(3)
+;Prince
+This is sudden, but... would you become my wife?
+$XASTART(35,5)
+$PAUSE
+$WIND(0)
+;Maria (uneasy)
+$FClC(11)
+...P-Please don't tease me.
+$XASTART(5,11)
+$PAUSE
+;Adochi (surprised)
+$WIND(0,O)
+$FCs(19,19)
+$FCs(L)
+$FCsC(2)
+$VWAIT(1)
+$WIND(3)
+Your Highness, what are you saying? You are the heir to this kingdom!
+$XASTART(20,1)
+$PAUSE
+$WIND(0)
+;Prince
+Of course, I know that. A queen bears a duty second only to the king's, and not just anyone could carry it. But with abilities like hers...
+$XASTART(35,6)
+$PAUSE
+$WIND(0)
+;Prince
+...Besides, I want to choose my own wife, at least. Adochi, would that be so wrong?
+$XASTART(35,7)
+$PAUSE
+$WIND(3)
+;Adochi
+$FCsC(1)
+Your Highness... if you have thought it through that far, then I, Adochi, will say no more.
+$XASTART(20,2)
+$PAUSE
+$WIND(3,O)
+$FCs(S)
+$VWAIT(1)
+$FCs(O)
+$WIND(3)
+;Prince
+As you just heard, marrying me may bring you nothing but hardship. So I'm hardly in a position to propose like this, but...
+$XASTART(35,8)
+$PAUSE
+;Maria (happy)
+$FClC(8)
+$WIND(0)
+I understand, Your Highness... I accept your proposal!
+$XASTART(5,12)
+$PAUSE
+$WIND(0,O)
+$FCl(O)
+$FCr(O)
+$WIND(0,O)
+$FDOUT()
+$PAUSE
+
+$MPLAY(14)
+$FDIN()
+$TMLD(15)
+$PAUSE
+$FCr(30,18)
+$WIND(3)
+;Ending
+;Flutter
+Hi there! It's Flutter the faery!
+$XASTART(37,14)
+$PAUSE
+...And so, your daughter's wish came true, and she became a princess at last!
+$XASTART(37,15)
+$PAUSE
+You raised her well, Master!
+$XASTART(38,0)
+$PAUSE
+;Flutter (happy)
+$FCrC(3)
+Now, let's give our blessings to the new princess! Flutter wishes you all every happiness!
+$XASTART(38,1)
+$PAUSE
+$FDOUT()
+$PAUSE
+$END(3)

@@ -1,0 +1,911 @@
+;Part 3: Hard course
+#001
+$MPLAY(19)
+;Opening (at home)
+;Narrator
+$FDIN()
+$TMLD(4)
+$PAUSE
+$FCl(1,1)
+$WIND(1)
+At last, the fateful day drew near.
+$PAUSE
+Will your daughter, %1, become a princess as she hopes?
+$PAUSE
+$WIND(1,O)
+$WIND(0)
+;Olive (happy)
+$FClC(8)
+I'm off, Father!
+$XASTART(10,10)
+$PAUSE
+$WIND(0,O)
+$WIND(1)
+$XASTART(99,0)
+;Narrator
+Never minding your worries, %1 dashed off into the castle town, as cheerful as ever.
+$PAUSE
+$WIND(1,O)
+$FDOUT()
+$PAUSE
+
+$FDIN()
+$TMLD(9)
+$PAUSE
+$FCl(1,1)
+$FCr(11,11)
+$WIND(3)
+;Olive vs Faery Queen (outskirts)
+;Faery Queen
+You have grown a great deal, I see.
+$XASTART(36,5)
+$PAUSE
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+Oh, you're the Faery Queen!
+$XASTART(10,11)
+$PAUSE
+$WIND(3)
+;Faery Queen
+I wish to test your strength, to see whether you are worthy of being a true princess.
+$XASTART(36,6)
+$PAUSE
+$WIND(0)
+;Olive (tense)
+$FClC(5)
+Y-Yes.
+$XASTART(10,12)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(5,5)
+$WIND(3)
+;Olive vs Wendy (street corner)
+;Wendy
+My goal is to beat you and become the number one magical girl!
+$XASTART(23,5)
+$PAUSE
+And in the end, I'll be the greatest wizard in the kingdom and retire to a life of ease!
+$XASTART(23,6)
+$PAUSE
+$WIND(0)
+;Olive (troubled)
+$FClC(7)
+I can't tell if that's a big goal or a small one.
+$XASTART(10,13)
+$PAUSE
+$WIND(3)
+;Wendy
+So that's why we're having a match!
+$XASTART(23,7)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(12)
+$PAUSE
+$FCl(1,1)
+$FCr(9,9)
+$WIND(0)
+;Olive vs Cait Sith (hut)
+;Olive (surprised)
+$FClC(2)
+Oh! You're Cait Sith, the cat faery!
+$XASTART(10,14)
+$PAUSE
+$WIND(3)
+;Cait Sith
+Young lady, I have come to see you today for one reason only.
+$XASTART(26,6)
+$PAUSE
+You have a jewel called the "Cat's Eye Stone," do you not?
+$XASTART(26,7)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+Huh? Y-Yes, I do.
+$XASTART(10,15)
+$PAUSE
+$WIND(3)
+;Cait Sith
+It is a precious treasure of the wildcats. Won't you give it back to them?
+$XASTART(26,8)
+$PAUSE
+Oh, of course, I'll see that you're rewarded for it.
+$XASTART(26,9)
+$PAUSE
+$WIND(0)
+;Olive (tense)
+$FClC(5)
+I'm sorry, but I can't give it back. The wildcat that had this Cat's Eye Stone attacked me!
+$XASTART(11,0)
+$PAUSE
+$WIND(3)
+;Cait Sith (angry)
+$FCrC(3)
+What!? You won't give it back? After I've asked you so nicely? Unbelievable!
+$XASTART(26,10)
+$PAUSE
+$WIND(0)
+;Olive (troubled)
+$FClC(7)
+Y-You don't have to get so angry...
+$XASTART(11,1)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(8,8)
+$WIND(3)
+;Olive vs Dragon Youth (street corner)
+;Dragon Youth (human form, tense)
+M-Miss! It's been so long!
+$XASTART(30,5)
+$PAUSE
+$WIND(0)
+;Olive
+Oh? Who's calling me?
+$XASTART(11,2)
+$PAUSE
+$WIND(3)
+;Dragon Youth (human form, tense)
+I'm the dragon from the valley checkpoint!
+$XASTART(30,6)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+A dragon?
+$XASTART(11,3)
+$PAUSE
+$WIND(3)
+;Dragon Youth (human form, tense)
+M-M-Miss!! P-Please marry me!!
+$XASTART(30,7)
+$PAUSE
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+...Huh?
+$XASTART(11,4)
+$PAUSE
+$WIND(3)
+;Dragon Youth (human form, tense)
+I'm sorry about that time! I've learned my lesson.
+$XASTART(30,8)
+$PAUSE
+But ever since then, I haven't been able to stop thinking about you, miss...
+$XASTART(30,9)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$WIND(1)
+;Branch event 4
+;Narrator
+$EVENT(17)
+The road splits in two. It looks as though either way leads to the castle...
+;$WIND(1,O)
+$PAUSE
+;$WIND(1)
+Which path will you choose?
+;	$WIND(1,O)
+;Right road -> F
+;Left road -> G
+$PAUSE
+$SETMENU(2,Right road,Left road)
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(003)
+IF(1)
+	$J(002)
+
+#002
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(0,0)
+$WIND(3)
+;F:
+;Olive vs Maria (street corner)
+;Maria
+Hold it. I won't let you go any further.
+$XASTART(5,13)
+$PAUSE
+$WIND(0)
+;Olive
+Why not?
+$XASTART(11,5)
+$PAUSE
+$WIND(3)
+;Maria
+Because I just can't. Sorry.
+$XASTART(5,14)
+$PAUSE
+$WIND(0)
+;Olive (troubled)
+$FClC(7)
+If you're sorry, then don't block my way!
+$XASTART(11,6)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(7,7)
+$WIND(3)
+;Olive vs Marcia (street corner)
+;Marcia
+Um, excuse me...
+$XASTART(33,4)
+$PAUSE
+$WIND(0)
+;Olive
+Yes?
+$XASTART(11,11)
+$PAUSE
+$WIND(3)
+;Marcia
+I'm Marcia, and, um, I'm kind of slow, and I'm not good at anything, reeeally...
+$XASTART(33,5)
+$PAUSE
+But housework is the one thing I'm sure of... And, um, I heard you were good at cooking and cleaning too, so...
+$XASTART(33,6)
+$PAUSE
+$WIND(0)
+;Olive
+Uh-huh, uh-huh.
+$XASTART(11,12)
+$PAUSE
+$WIND(3)
+;Marcia
+So, um, I thought I'd have a match with you, just once.
+$XASTART(33,7)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+...But this isn't housework, is it?
+$XASTART(11,13)
+$PAUSE
+;Olive (surprised)
+$FClC(2)
+Ah! You started the game all by yourself!
+$XASTART(11,14)
+$PAUSE
+$WIND(3)
+;Marcia
+Ehehehe...
+$XASTART(33,8)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$WIND(1)
+;Branch event 5
+;Narrator
+$EVENT(17)
+Once again the road splits in two. Again, it looks as though either way leads to the castle...
+;$WIND(1,O)
+$PAUSE
+;$WIND(1)
+Which path will you choose?
+;	$WIND(1,O)
+$PAUSE
+$SETMENU(2,Right road,Left road)
+;Right road -> H
+;Left road -> I
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(008)
+IF(1)
+	$J(009)
+
+#003
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(2,2)
+$WIND(3)
+;G:
+;Olive vs Lisa (street corner)
+;Lisa
+Oh, this is a dead end.
+$XASTART(14,2)
+$PAUSE
+$WIND(0)
+;Olive (troubled)
+$FClC(7)
+But I need to get through here.
+$XASTART(11,7)
+$PAUSE
+$WIND(3)
+;Lisa
+So what? Why not take another road?
+$XASTART(14,3)
+$PAUSE
+$WIND(0)
+;Olive (angry)
+$FClC(9)
+You're so mean!
+$XASTART(11,8)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(14,14)
+$WIND(3)
+;Olive vs Charmy (street corner)
+;Charmy
+Dancing is good for your figure, too, you know.
+$XASTART(29,3)
+$PAUSE
+$WIND(0)
+;Olive
+...M-Maybe it is.
+$XASTART(11,9)
+$PAUSE
+$WIND(3)
+;Charmy
+You're looking a teensy bit plump, dear. Come on, let's dance it off together!
+$XASTART(29,5)
+$PAUSE
+$WIND(0)
+;Olive (angry)
+$FClC(9)
+How rude! I am not plump!
+$XASTART(11,10)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$WIND(1)
+;Branch event 6
+;Narrator
+$EVENT(17)
+Once again the road splits in two. Again, it looks as though either way leads to the castle...
+$PAUSE
+Which way will you go?
+;	$WIND(1,O)
+$PAUSE
+$SETMENU(2,Right road,Left road)
+;Right road -> J
+;Left road -> K
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(006)
+IF(1)
+	$J(007)
+
+#006
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(13,13)
+$WIND(3)
+;H:
+;Olive vs Cheer (street corner)
+;Cheer (tense)
+$FCrC(3)
+Eeek! I'm going to be late!
+$XASTART(28,3)
+$PAUSE
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+Oh!
+$XASTART(11,15)
+$PAUSE
+$WIND(3)
+;	SE: thud!
+;	Cheer (angry)
+$SE(4)
+$ACTLOAD(0)
+$FCrC(4)
+Owww! Watch where you're going!
+$XASTART(28,4)
+$PAUSE
+$WIND(0)
+;Olive (angry)
+$FClC(9)
+You're the one who bumped into me!
+$XASTART(12,0)
+$PAUSE
+$WIND(3)
+;Cheer (surprised)
+$FCrC(2)
+Oh no, I don't have time for this! I've got a test at school today, and I'm going to be late!
+$XASTART(28,5)
+$PAUSE
+$WIND(0)
+;Olive (angry)
+Hey, wait right there!
+$XASTART(12,1)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(010)
+
+#007
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(15,15)
+$WIND(3)
+;I:
+;Olive vs Humming (street corner)
+;Humming
+Singing is wonderful, isn't it? I feel happiest when I'm singing.
+$XASTART(32,3)
+$PAUSE
+$WIND(0)
+;Olive
+I'm not good at singing... I guess I just don't have the talent.
+$XASTART(12,2)
+$PAUSE
+$WIND(3)
+;Humming
+It isn't about talent. You sing with your heart.
+$XASTART(32,4)
+$PAUSE
+All right! Let me show you how wonderful singing can be!
+$XASTART(32,5)
+$PAUSE
+$WIND(0)
+;Olive (shy)
+$FClC(6)
+Huh? We're singing here? That's so embarrassing!
+$XASTART(12,3)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(010)
+
+#008
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(4,4)
+$WIND(3)
+;J:
+;Olive vs Anita (street corner)
+;Anita
+I'm Anita Cassandra, the girl who's going to be the strongest swordswoman in the world someday.
+$XASTART(21,5)
+$PAUSE
+Hah! I heard you were pretty strong, but it looks like I had nothing to worry about.
+$XASTART(21,6)
+$PAUSE
+$WIND(0)
+;Olive (doubtful)
+$FClC(4)
+What's her problem? How rude.
+$XASTART(12,4)
+$PAUSE
+$WIND(3)
+;Anita
+Oh my, aren't we prim. Everyone only makes a fuss over you because your father is famous, isn't that right?
+$XASTART(21,7)
+$PAUSE
+;Anita (laughing)
+$FCrC(2)
+And yet you've gone and fooled yourself into thinking you're strong. What a joke!
+$XASTART(21,8)
+$PAUSE
+$WIND(0)
+;Olive (angry)
+$FClC(9)
+Why, you...! I've had enough of this! There's no way I'll lose to the likes of you!
+$XASTART(12,5)
+$PAUSE
+$WIND(3)
+;Anita
+$FCrC(1)
+...That's more like it. Now, let's have our match!
+$XASTART(21,9)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(010)
+
+#009
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(1,1)
+$FCr(6,6)
+$WIND(3)
+;K:
+;Olive vs Patricia (street corner)
+;Patricia
+I'm Patricia. These days, when society talks about its number one beauty, it means you or me.
+$XASTART(31,10)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+Huh? Is that so?
+$XASTART(12,6)
+$PAUSE
+$WIND(3)
+;Patricia
+I've been thinking. Society doesn't need two number ones.
+$XASTART(31,11)
+$PAUSE
+$WIND(3)
+;Patricia
+So let's settle this. In front of everyone.
+$XASTART(31,12)
+$PAUSE
+$WIND(0)
+;Olive (tense)
+$FClC(5)
+I had no idea. High society is a scary place...
+$XASTART(12,7)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+#010
+$MPLAY(19)
+$FDIN()
+$TMLD(15)
+$PAUSE
+$FCl(1,1)
+$FCr(16,16)
+$WIND(3)
+;Olive vs Prince (castle)
+;Young man
+Why, hello there.
+$XASTART(35,0)
+$PAUSE
+$WIND(0)
+;Olive
+Oh? And who might you be?
+$XASTART(12,8)
+$PAUSE
+$WIND(3)
+;Young man
+Unless I'm mistaken, you're the daughter of the hero who saved the kingdom?
+$XASTART(35,1)
+$PAUSE
+$WIND(0)
+;Olive
+You know my father?
+$XASTART(12,9)
+$PAUSE
+$WIND(0,O)
+$FCs(19,19)
+$FCs(L)
+$VWAIT(1)
+;Adochi
+$WIND(3)
+Your Highness, is something the matter?
+$XASTART(20,0)
+$PAUSE
+$WIND(3,O)
+$FCs(S)
+$VWAIT(1)
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+Huh! You're the prince?
+$XASTART(12,10)
+$PAUSE
+$WIND(3)
+;Young man
+Young lady, would you grant me a match?
+$XASTART(35,2)
+$PAUSE
+$FCs(O)
+If the hero himself has been teaching you, then surely...
+$XASTART(35,9)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(2)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(15)
+$PAUSE
+$FCl(1,1)
+$FCr(16,16)
+$WIND(3)
+;After the battle
+;Prince
+Splendid. I have never met a young lady as beautiful and as clever as you.
+$XASTART(35,4)
+$PAUSE
+$WIND(0)
+;Olive (shy)
+$FClC(6)
+Oh... I don't deserve such kind words.
+$XASTART(12,11)
+$PAUSE
+$WIND(3)
+;Prince
+This is sudden, but... would you become my wife?
+$XASTART(35,5)
+$PAUSE
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+Wh-What are you saying, all of a sudden...?
+$XASTART(12,12)
+$PAUSE
+$WIND(0,O)
+$FCs(19,19)
+$FCs(L)
+$VWAIT(1)
+$FCsC(2)
+$WIND(3)
+;Adochi (surprised)
+Your Highness, what are you saying? You are the heir to this kingdom!
+$XASTART(20,1)
+$PAUSE
+$WIND(0)
+;Prince
+Of course, I know that. A queen bears a duty second only to the king's, and not just anyone could carry it. But with abilities like hers...
+$XASTART(35,6)
+$PAUSE
+...Besides, I want to choose my own wife, at least. Adochi, would that be so wrong?
+$XASTART(35,7)
+$PAUSE
+$WIND(3)
+$FCsC(1)
+;Adochi
+Your Highness... if you have thought it through that far, then I, Adochi, will say no more.
+$XASTART(20,2)
+$PAUSE
+$WIND(3,O)
+$FCs(S)
+$VWAIT(1)
+;Prince
+$WIND(3)
+As you just heard, marrying me may bring you nothing but hardship. So I'm hardly in a position to propose like this, but...
+$XASTART(35,8)
+$PAUSE
+$FCs(O)
+$WIND(0)
+;Olive (shy)
+$FClC(6)
+No, Your Highness, thank you. I'm still inexperienced, but I'll do my very best...
+$XASTART(12,13)
+$PAUSE
+$WIND(0,O)
+$FCl(O)
+$FCr(O)
+$FDOUT()
+$PAUSE
+
+$FDIN()
+$TMLD(15)
+$PAUSE
+$ACTLOAD(1)
+$FCl(1,1)
+$FCr(10,10)
+$WIND(3)
+;Challenger battle
+;Olive vs Cube (castle)
+;Cube
+Miss!
+$XASTART(25,4)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+Oh, Cube! What's the matter?
+$XASTART(12,14)
+$PAUSE
+$WIND(3)
+;Cube
+Congratulations. To think the day would come when you, who were once so small, would become a princess of the kingdom... I'm overcome.
+$XASTART(25,5)
+$PAUSE
+$WIND(0)
+;Olive (happy)
+$FClC(8)
+You've done so much for me, Cube.
+$XASTART(12,15)
+$PAUSE
+$WIND(3)
+;Cube
+Miss, please accept this token of my congratulations!
+$XASTART(25,6)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(1)
+IF(1)
+	$J(013)
+IF(0)
+	$J(012)
+
+#012
+$MPLAY(14)
+$FDIN()
+$TMLD(15)
+$PAUSE
+$FCl(1,1)
+$FCr(10,10)
+$WIND(3)
+;After the battle (if she loses to Cube)
+;Cube
+Miss, with skills like these, you still have a great deal of training ahead of you. Or so I'd like to say, but...
+$XASTART(25,7)
+$PAUSE
+$WIND(3)
+I mustn't stand in the way of your future, Miss.
+$XASTART(25,8)
+$PAUSE
+$WIND(3)
+;Cube (happy)
+$FCrC(4)
+Please, live happily with the prince. Congratulations.
+$XASTART(25,9)
+$PAUSE
+$WIND(0)
+;Olive (happy tears)
+$FClC(13)
+Thank you, Cube...
+$XASTART(13,0)
+$PAUSE
+$FDOUT()
+$PAUSE
+$FDIN()
+$TMLD(15)
+$PAUSE
+$FCr(30,18)
+$WIND(3)
+;Ending A
+;Flutter
+Hi there! It's Flutter the faery!
+$XASTART(38,6)
+$PAUSE
+...And so, your daughter's wish came true, and she became a princess at last!
+$XASTART(38,7)
+$PAUSE
+;Flutter (happy)
+$FCrC(3)
+Now, may the kingdom's future shine bright!
+$XASTART(38,8)
+$PAUSE
+$FDOUT()
+$PAUSE
+$END(6)
