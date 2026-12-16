@@ -5,19 +5,25 @@
 An English translation of *Princess Maker: Pocket Daisakusen*, the 1998 PlayStation spin-off of the Princess
 Maker series.
 
+This repository holds the translation's source: the patch code, the English script, the fonts and the tools that build
+an English disc from **your own copy** of the game. It does not contain the game, and no patch file is released.
+
+The script is localized rather than translated word for word, in the same house style as my other PM patches:
+[*Legend of Another World*](https://github.com/moonanon/princess-maker-another-world-en) and
+[*Yumemiru Yousei*](https://github.com/moonanon/princess-maker-3-en).
+
+**The whole game is fully playable in English.** Issue reports are welcome, whether it's a bug or a line that reads
+awkwardly. I tend to keep refining things, so there may be further releases, but the patch is perfectly playable as it
+is.
+
+# About the Game
+
 *Pocket Operation* is a *Puyo Puyo* style crossover game. It takes the daughters of the first three games (no Melody from the SNES game, unfortunately): Maria from *Princess Maker*, Olive from *Princess Maker 2* and Lisa, from *Princess Maker 3* and drops them into a puzzle game with everyone they know along for the ride. The PM1 and PM2 girls get personalities the way Lisa has a more obvious personality in PM3. It's a fun, cozy puzzle game that endears you to the Princess Maker cinematic universe.
 
 The game has a "Story Mode" with three difficulties that affect your ending and who you fight. Think of them more like chapters. With Easy being the prologue. 
 
 Outside the story there are **League**, **VS** and **Endless** modes, and **Rules**, an in-game
 tutorial.
-
-This repository holds the translation's source: the patch code, the English script, the fonts and the tools that build
-an English disc from **your own copy** of the game. It does not contain the game, and no patch file is released.
-
-**The whole game is fully playable in English.** Issue reports are welcome, whether it's a bug or a line that reads
-awkwardly. I tend to keep refining things, so there may be further releases, but the patch is perfectly playable as it
-is.
 
 ## Screenshots
 
@@ -89,12 +95,6 @@ different version of ImageMagick may draw the picture labels a few pixels differ
 ## Known issues
 
 - The opening song isn't subtitled yet.
-
-## The translation
-
-The script is localized rather than translated word for word, in the same house style as my other PM patches:
-[*Legend of Another World*](https://github.com/moonanon/princess-maker-another-world-en) and
-[*Yumemiru Yousei*](https://github.com/moonanon/princess-maker-3-en).
 
 ## What is where
 
