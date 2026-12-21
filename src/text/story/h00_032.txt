@@ -1,0 +1,804 @@
+;Princess Maker
+;Pocket Operation
+;Scenario: Princess Maker Yumemiru Yousei
+;○○○ is the daughter's name
+;Part 1: Easy course
+;Part 2: Normal course
+
+;Opening (at home)
+;Lisa (happy)
+#001
+$MPLAY(19)
+$FDIN()
+$TMLD(5)
+$PAUSE
+$FCl(2,2)
+$FClC(8)
+$WIND(0)
+Good morning, Father!
+$XASTART(14,10)
+$PAUSE
+$XASTART(99,0)
+;Narrator
+$WIND(0,O)
+$WIND(1)
+As always, %2 greeted you brightly that morning.
+$PAUSE
+;Lisa
+$WIND(1,O)
+$WIND(0)
+$FClC(1)
+Guess what? I'm going to the castle today!
+$XASTART(14,11)
+$PAUSE
+$XASTART(99,0)
+;Narrator
+$WIND(0,O)
+$WIND(1)
+Oh? %2 seems to have something in mind.
+$PAUSE
+;Lisa
+$WIND(1,O)
+$WIND(0)
+I want to meet the prince. I mean, nobody who's never even met a prince could become a princess, right?
+$XASTART(14,12)
+$PAUSE
+$WIND(0,O)
+$WIND(1)
+$XASTART(99,0)
+Well, well. Can one really meet a prince as easily as that?
+$PAUSE
+;Lisa (happy)
+$WIND(1,O)
+$FClC(8)
+$WIND(0)
+Okay, I'm off!
+$XASTART(14,13)
+$PAUSE
+$XASTART(99,0)
+;Narrator
+$WIND(0,O)
+$WIND(1)
+And with that, %2 dashed cheerfully out of the house.
+$PAUSE
+$WIND(1,O)
+$FDOUT()
+$PAUSE
+
+;Lisa vs Cheer (street corner)
+#002
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(13,13)
+$WIND(3)
+;Cheer
+Oh, long time no see! You haven't been coming to school lately. What's up?
+$XASTART(28,8)
+$PAUSE
+$WIND(0)
+;Lisa
+Sorry, Cheer, I'm in a hurry. I'm going to the castle. See you later!
+$XASTART(14,14)
+$PAUSE
+$WIND(3)
+;Cheer
+Not so fast. You're my rival, after all. Give me a proper answer!
+$XASTART(28,9)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Lisa vs Anita (street corner)
+#003
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(4,4)
+$WIND(3)
+;SE: crash!
+$SE(5)
+$ACTLOAD(4)
+;Anita
+Hey, where do you think you're going? Watch your step!
+$XASTART(21,10)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+Oh! I'm sorry!
+$XASTART(14,15)
+$PAUSE
+$WIND(0,O)
+$WIND(1,O)
+$WIND(1)
+$XASTART(99,0)
+;Narrator
+In her hurry, %2 seems to have knocked over a suit of armor displayed in front of the weapon shop.
+$PAUSE
+$WIND(1,O)
+$WIND(0)
+;Lisa (troubled)
+Oh no... and I'm in such a hurry!
+$XASTART(15,0)
+$PAUSE
+$WIND(3)
+;Anita
+Don't "oh no" me. Clean this up before you go!
+$XASTART(21,11)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Lisa vs Humming (street corner)
+#004
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(15,15)
+$WIND(3)
+;Humming
+Oh, you're just in time...
+$XASTART(32,7)
+$PAUSE
+$WIND(0)
+;Lisa
+Oh, Humming. What's the matter?
+$XASTART(15,1)
+$PAUSE
+$WIND(3)
+;Humming
+Won't you come to church with me? They say the choir is short of people.
+$XASTART(32,1)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+Huh? Wait a moment. I have somewhere to be...
+$XASTART(15,2)
+$PAUSE
+$WIND(0)
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Lisa vs Wendy (street corner)
+#005
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(5,5)
+$WIND(3)
+;Wendy
+Won't you buy a throwing pot? Fire bombs, fresh today!
+$XASTART(23,0)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+Huh?
+$XASTART(15,3)
+$PAUSE
+$WIND(3)
+;Wendy
+If I don't sell these soon, I can't go home... Please, buy a throwing pot!
+$XASTART(23,1)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+B-But aren't these unlicensed "fire spells"? Is that really okay?
+$XASTART(15,4)
+$PAUSE
+$WIND(3)
+;Wendy
+Tch, you caught me. I guess there's no such thing as easy money, huh?
+$XASTART(23,8)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Branch event 1
+#006
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$WIND(1)
+$EVENT(17)
+;Narrator
+Well then...
+$PAUSE
+Here the road splits in two.
+$PAUSE
+Both roads lead to the castle, but each takes a slightly different way.
+;	$WIND(1,O)
+;Right road -> A
+;Left road -> B
+$PAUSE
+$SETMENU(2,Right road,Left road)
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(007)
+IF(1)
+	$J(009)
+
+;A:
+;Lisa vs Ariel (street corner)
+#007
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(12,12)
+$WIND(0)
+;Lisa
+Oh, Ariel. What's the matter?
+$XASTART(15,5)
+$PAUSE
+$WIND(3)
+;Ariel
+I'm just about to set off on a warrior's training journey!
+$XASTART(22,11)
+$PAUSE
+$WIND(0)
+;Lisa
+Wow, that's amazing!
+$XASTART(15,6)
+$PAUSE
+$WIND(3)
+;Ariel
+...But it's my first time, so I'm a little scared to go alone.
+$XASTART(22,12)
+$PAUSE
+Hey, please? Won't you come on the training journey with me?
+$XASTART(22,13)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+Ugh... what do I do now?
+$XASTART(15,7)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+
+;Branch event 2
+#008
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$WIND(1)
+;Narrator
+$EVENT(16)
+Which path will you choose?
+;	$WIND(1,O)
+;Go to the north gorge -> C
+;Go to the south forest -> D
+$PAUSE
+$SETMENU(2,North gorge,South forest)
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(010)
+IF(1)
+	$J(011)
+
+;B:
+;Lisa vs Charmy (street corner)
+#009
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(14,14)
+$WIND(0)
+;Lisa
+Oh, Charmy. What's the matter?
+$XASTART(15,8)
+$PAUSE
+$WIND(3)
+;Charmy
+Oh! N-No, it's nothing!
+$XASTART(29,6)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+Is that so...?
+$XASTART(15,9)
+$PAUSE
+$WIND(3)
+;Charmy
+Really, it's nothing!
+$XASTART(29,7)
+$PAUSE
+Look, you're in a hurry, aren't you? You'd better get going!
+$XASTART(29,8)
+$PAUSE
+$WIND(0)
+;Lisa (doubtful)
+$FClC(4)
+When you say it like that, it only makes me more curious...
+$XASTART(15,10)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+
+;Branch event 3
+;Lisa (puzzled)
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(14,14)
+$FClC(3)
+$WIND(0)
+So, what was it in the end...?
+$XASTART(15,11)
+$PAUSE
+$WIND(3)
+;Charmy (uneasy)
+$FCrC(2)
+When I tried to go home, there was a strange person standing in the road.
+$XASTART(29,9)
+$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$WIND(1)
+$XASTART(99,0)
+;Narrator
+Charmy looks worried. What will you do?
+$PAUSE
+$WIND(1,O)
+$WIND(0)
+;Choice
+;Leave her be -> D
+;Help Charmy -> E
+;Lisa
+$SETMENU(2,Leave her be,Help Charmy)
+$PAUSE
+IF(0)
+	$J(020)
+IF(1)
+	$J(021)
+#020
+$FClC(1)
+Oh, that's too bad. Well, I'm in a hurry, so...
+$XASTART(15,12)
+$PAUSE
+$FDOUT()
+$PAUSE
+$WIND(0,O)
+$J(011)
+
+#021
+;Lisa
+Then just chase them off! All right, I'll go and take a look for you.
+$XASTART(15,13)
+$PAUSE
+$FDOUT()
+$PAUSE
+$WIND(0,O)
+$J(012)
+
+;C:
+;Lisa vs Dragon Youth (Dragon Valley)
+#010
+$FDIN()
+$TMLD(11)
+$PAUSE
+$FCl(2,2)
+$FCr(8,20)
+$WIND(3)
+;Dragon Youth (dragon form, normal)
+Girl! This is the mouth of Dragon Valley. It is no place for the likes of a human!
+$XASTART(30,0)
+$PAUSE
+$WIND(0)
+;Lisa (puzzled)
+$FClC(3)
+Dragon Valley?
+$XASTART(15,14)
+$PAUSE
+$WIND(3)
+;Dragon Youth (dragon form, normal)
+This valley has been the home of my clan since the dawn of time.
+$XASTART(30,1)
+$PAUSE
+If unclean creatures like humans come in, they'll defile it!
+$XASTART(30,2)
+$PAUSE
+$WIND(0)
+;Lisa (angry)
+$FClC(9)
+Wh-What did you say!?
+$XASTART(15,15)
+$PAUSE
+$WIND(3)
+;Dragon Youth (dragon form, normal)
+Well, if you absolutely must pass, I suppose I could let you through for a toll of 200 Gold.
+$XASTART(30,3)
+$PAUSE
+$WIND(0)
+;Lisa (doubtful)
+$FClC(4)
+Oh? All that swagger, and in the end you're only after money.
+$XASTART(16,0)
+$PAUSE
+$WIND(3)
+;Dragon Youth (dragon form, normal)
+Say what you like. A young dragon must build up his hoard while he can. A happy old age doesn't pay for itself!
+$XASTART(30,4)
+$PAUSE
+$WIND(0)
+;Lisa (angry)
+$FClC(9)
+Setting up a lawless checkpoint to frighten travelers... you wicked dragon! I'll drive you out myself!
+$XASTART(16,1)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(013)
+
+;D:
+;Lisa vs Cait Sith (hut)
+#011
+$MPLAY(19)
+$FDIN()
+$TMLD(12)
+$PAUSE
+$FCl(2,2)
+$VWAIT(1)
+$WIND(0)
+;Lisa
+Phew, I'm tired of walking. I think I'll take a little rest here.
+$XASTART(16,2)
+$PAUSE
+;Lisa (puzzled)
+$FClC(3)
+Oh? Someone's there.
+$XASTART(16,3)
+$PAUSE
+$WIND(0,O)
+$FCr(9,9)
+$VWAIT(1)
+$WIND(3)
+;Cat
+Well, well, young lady.
+$XASTART(26,0)
+$PAUSE
+$WIND(0)
+;Lisa (surprised)
+$FClC(2)
+Eeek! Th-The cat talked!!
+$XASTART(16,4)
+$PAUSE
+$WIND(3)
+;Cait Sith
+How rude. I am the faery Cait Sith, revered as a god by all of catkind.
+$XASTART(26,1)
+$PAUSE
+There is nothing strange at all in my understanding human speech.
+$XASTART(26,2)
+$PAUSE
+$WIND(0)
+;Lisa
+$FClC(1)
+Huh... So you're Cait Sith, the cat faery. That's a first for me.
+$XASTART(16,5)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(013)
+
+;E:
+;Lisa vs Sylvie Vartan (street corner)
+#012
+$MPLAY(19)
+$FDIN()
+$TMLD(6)
+$PAUSE
+$FCl(2,2)
+$FCr(3,3)
+$WIND(0)
+;Lisa
+Hey, you there.
+$XASTART(16,6)
+$PAUSE
+$WIND(3)
+;Sylvie Vartan
+You mean me?
+$XASTART(27,3)
+$PAUSE
+$WIND(0)
+;Lisa (tense)
+$FClC(5)
+Swinging a blade around in the middle of the road is a nuisance to everyone around you, you know.
+$XASTART(16,7)
+$PAUSE
+$WIND(3)
+;Sylvie Vartan
+Girl, come any closer and you'll get hurt. Be gone.
+$XASTART(27,0)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+No, like I said, listen...
+$XASTART(16,8)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Before the boss battle (castle square)
+#013
+$MPLAY(19)
+$FDIN()
+$TMLD(13)
+$PAUSE
+$FCl(2,2)
+$WIND(1)
+;Narrator
+Well... at long last, %2 reached the square in front of the castle.
+$PAUSE
+$WIND(1,O)
+$WIND(0)
+;Lisa (happy)
+$FClC(8)
+Whew, finally, the castle! Almost there.
+$XASTART(16,9)
+$PAUSE
+$WIND(0,O)
+$WIND(1)
+$XASTART(99,0)
+;Narrator
+And just then...
+$PAUSE
+;	SE: rumble
+;	(screen shakes)
+;	Narrator
+$FClC(1)
+$ACTLOAD(8)
+$SE(0)
+;$ACTLOAD(0)
+Hm? Earthquakes are rare in this kingdom, deep in the heart of the continent...
+$PAUSE
+Oh! A great crack is opening at %2's feet!
+$PAUSE
+$SE(1)
+$ACTLOAD(9)
+$WIND(1,O)
+$WIND(0)
+;Lisa (surprised)
+$FClC(2)
+Eeek!?
+$XASTART(16,10)
+$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FDOUT()
+$PAUSE
+$VWAIT(1)
+$ACTLOAD(10)
+$VWAIT(1)
+
+;Lisa vs Mole Prince (underground)
+#014
+$FDIN()
+$TMLD(14)
+$PAUSE
+$FCr(17,17)
+$VWAIT(1)
+$WIND(3)
+;Mole Prince
+Good day, lovely young lady.
+$XASTART(34,0)
+$PAUSE
+$WIND(3,O)
+$FCl(2,2)
+$VWAIT(1)
+$WIND(0)
+;Lisa (uneasy)
+$FClC(11)
+Where am I? This is kind of scary...
+$XASTART(16,11)
+$PAUSE
+$WIND(3)
+;Mole Prince
+There, there, you're quite all right now. It was only a small accident.
+$XASTART(34,1)
+$PAUSE
+And how lucky I am! Thanks to it, I've met a beautiful young lady like you.
+$XASTART(34,2)
+$PAUSE
+$WIND(0)
+;Lisa (shy)
+$FClC(6)
+Oh, w-well... you're an honest one, aren't you...
+$XASTART(16,12)
+$PAUSE
+$WIND(3)
+;Mole Prince
+Forgive me for not introducing myself sooner. I am, in fact, the prince of the Underground Kingdom.
+$XASTART(34,3)
+$PAUSE
+Young lady, this must be fate. Would you do me the honor of marrying me?
+$XASTART(34,4)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+...But somehow, an underground kingdom isn't quite what I had in mind...
+$XASTART(16,13)
+$PAUSE
+$WIND(0)
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(2)
+
+;Challenger battle
+;Lisa vs Flutter (underground)
+$MPLAY(19)
+$FDIN()
+$TMLD(14)
+$PAUSE
+$ACTLOAD(1)
+$FCl(2,2)
+$FCr(18,18)
+$WIND(0)
+;Lisa
+Oh, Flutter. What's the matter?
+$XASTART(16,14)
+$PAUSE
+$WIND(3)
+;Flutter
+Miss! Are you really going to become a princess of the Underground Kingdom?
+$XASTART(38,12)
+$PAUSE
+$WIND(0)
+;Lisa
+Huh? Well, I don't know... The Mole Prince seems like a nice enough person...
+$XASTART(16,15)
+$PAUSE
+$WIND(3)
+;Flutter
+No, no, no! Your dream is to be a princess of the human world, isn't it!?
+$XASTART(38,13)
+$PAUSE
+$WIND(0)
+;Lisa (troubled)
+$FClC(7)
+Well, yes, but...
+$XASTART(17,0)
+$PAUSE
+$WIND(3)
+;Flutter
+If you take the Hard Course properly, you might even get a chance to meet a prince of the human world!
+$XASTART(38,14)
+$PAUSE
+$WIND(0)
+;Lisa (surprised)
+$FClC(2)
+Oh, really?
+$XASTART(17,1)
+$PAUSE
+$WIND(3)
+;Flutter
+But to get there, you'll have to beat Flutter first!
+$XASTART(37,8)
+$PAUSE
+;Flutter (smug)
+$FCrC(5)
+Otherwise, you'd never make it through the Hard Course!
+$XASTART(37,9)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(1)
+IF(1)
+	$J(016)
+IF(0)
+	$J(017)
+
+;After the battle
+;If the daughter wins:
+#016
+$MPLAY(14)
+$FDIN()
+$TMLD(14)
+$PAUSE
+$FCl(2,2)
+$FCr(18,21)
+$VWAIT(1)
+$WIND(3)
+;Flutter (exhausted)
+You did it... Miss... Flutter has nothing left to teach you...
+$XASTART(24,0)
+$PAUSE
+$FCrC(2)
+Go on, then. Off to the Hard Course...
+$XASTART(24,1)
+$PAUSE
+$FDOUT()
+$PAUSE
+$END(10)

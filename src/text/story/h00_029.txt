@@ -1,0 +1,832 @@
+;Princess Maker
+;Pocket Operation
+;Scenario: Princess Maker 2
+;○○○ is the daughter's name
+;Part 2: Normal course
+
+#001
+$MPLAY(19)
+$FDIN()
+$TMLD(4)
+$PAUSE
+$FCl(1,1)
+$VWAIT(1)
+$WIND(0)
+;Opening (at home)
+;Olive (happy)
+$FClC(8)
+Good morning, Father.
+$XASTART(7,12)
+$PAUSE
+$WIND(0,O)
+$XASTART(99,0)
+;Narrator
+$WIND(1)
+As always, %1 greeted you brightly that morning.
+$PAUSE
+$WIND(1,O)
+;Olive
+$FClC(1)
+$WIND(0)
+You know what? I've decided what I want to be when I grow up!
+$XASTART(7,13)
+$PAUSE
+$WIND(0,O)
+$FCr(10,10)
+$VWAIT(1)
+$WIND(3)
+;Cube
+Having a goal is a very fine thing. But what is it, exactly, that you wish to become?
+$XASTART(25,0)
+$PAUSE
+$WIND(0)
+;Olive
+Well, um...
+$XASTART(7,14)
+$PAUSE
+;Olive (shy)
+$FClC(6)
+No, it's too embarrassing to say.
+$XASTART(7,15)
+$PAUSE
+$WIND(3)
+;Cube
+Now I'm curious. Please, do tell.
+$XASTART(25,1)
+$PAUSE
+$WIND(0)
+;Olive
+$FClC(1)
+Nope!
+$XASTART(8,0)
+$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$WIND(1)
+$XASTART(99,0)
+;Narrator
+It seems best not to press her.
+$PAUSE
+$WIND(1,O)
+$WIND(0)
+;Olive
+Well, I'm off!
+$XASTART(8,1)
+$PAUSE
+$FCl(O)
+$WIND(0,O)
+$WIND(1)
+;Narrator
+$XASTART(99,0)
+Oh? Where could she be going?
+$PAUSE
+$WIND(1,O)
+$WIND(3)
+;Cube
+There is nothing in particular on her schedule today. It is a free day.
+$XASTART(25,2)
+$PAUSE
+But the other day she was looking up the road to the castle on a map, so I expect she's headed...
+$XASTART(25,3)
+$PAUSE
+$XASTART(99,0)
+$WIND(3,O)
+$FDOUT()
+$PAUSE
+
+#002
+$FDIN()
+$TMLD(10)
+$PAUSE
+$FCl(1,1)
+$FCr(13,13)
+$WIND(3)
+;Olive vs Cheer (school)
+;Cheer
+Oh? I haven't seen your face before. Are you a transfer student?
+$XASTART(28,6)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+Huh? Oh, where am I?
+$XASTART(8,2)
+$PAUSE
+$WIND(3)
+;Cheer
+This is the school, of course.
+$XASTART(28,1)
+$PAUSE
+$WIND(0)
+;Olive (troubled)
+$FClC(7)
+When did that happen...? I must have gotten lost.
+$XASTART(8,3)
+$PAUSE
+$WIND(3)
+;Cheer
+Is that so? Well, since you came all this way, you might as well sit in on a class.
+$XASTART(28,7)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+#003
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(1,1)
+$FCr(4,4)
+$WIND(3)
+;Olive vs Anita (street corner)
+;Anita
+Welcome! What are you looking for?
+$XASTART(21,0)
+$PAUSE
+$WIND(0)
+;Olive
+I came to find a lovely dress!
+$XASTART(8,4)
+$PAUSE
+$WIND(3)
+;Anita
+This is a weapon shop, so the closest thing we've got is armor or chain mail. If you want a dress, try the tailor.
+$XASTART(21,4)
+$PAUSE
+$WIND(0)
+;Olive (troubled)
+$FClC(7)
+Hmph! What a rude shopkeeper!
+$XASTART(8,5)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+#004
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(1,1)
+$FCr(15,15)
+$WIND(3)
+;Olive vs Humming (street corner)
+;Humming
+Oh, excuse me. Do you have a moment?
+$XASTART(32,0)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+What is it?
+$XASTART(8,6)
+$PAUSE
+$WIND(3)
+;Humming
+Won't you join the town choir? We're short of members right now, and we're in a bit of a fix.
+$XASTART(32,6)
+$PAUSE
+$WIND(0)
+;Olive (troubled)
+$FClC(7)
+Huh? Wait a moment. Who are you?
+$XASTART(8,7)
+$PAUSE
+$WIND(3)
+;Humming
+Oh, how rude of me. Here, this is who I am.
+$XASTART(32,2)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+#005
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(1,1)
+$FCr(5,5)
+$WIND(3)
+;Olive vs Wendy (street corner)
+;Wendy
+Welcome! This is the general store.
+$XASTART(37,0)
+$PAUSE
+$WIND(0)
+;Olive (torn)
+$FClC(12)
+Hmm, what should I do? I just can't decide.
+$XASTART(8,8)
+$PAUSE
+$WIND(3)
+;Wendy
+What are you looking for?
+$XASTART(37,1)
+$PAUSE
+$WIND(0)
+;Olive
+$FClC(1)
+A birthday present for Father...
+$XASTART(8,9)
+$PAUSE
+$WIND(3)
+;Wendy
+I see, I see. And what's your budget? What!? With that, you couldn't even buy a scrap of cloth!
+$XASTART(23,3)
+$PAUSE
+$WIND(0)
+;Olive (sad)
+$FClC(10)
+...Ugh.
+$XASTART(8,10)
+$PAUSE
+$WIND(3)
+;Wendy
+All right, today's a special deal! Beat me, and I'll let you have it for half price.
+$XASTART(23,4)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+#006
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$WIND(1)
+;Branch event 1
+;Narrator
+$EVENT(17)
+Well then...
+$PAUSE
+Here the road splits in two.
+$PAUSE
+Both roads lead to the castle, but each takes a slightly different way.
+;$WIND(1,O)
+$PAUSE
+$SETMENU(2,Right road,Left road)
+;Right road -> A
+;Left road -> B
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(007)
+IF(1)
+	$J(009)
+
+#007
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(1,1)
+$FCr(12,12)
+$WIND(3)
+;A:
+;Olive vs Ariel (street corner)
+;Ariel
+The way of the martial arts runs deep, you know.
+$XASTART(22,3)
+$PAUSE
+$WIND(0)
+;Olive
+Uh-huh, I see.
+$XASTART(8,11)
+$PAUSE
+$WIND(3)
+;Ariel
+And I can tell you're quite skilled yourself.
+$XASTART(22,4)
+$PAUSE
+$WIND(0)
+;Olive (tense)
+$FClC(5)
+Don't tell me... you're going to ask me for a match?
+$XASTART(8,12)
+$PAUSE
+$WIND(3)
+;Ariel
+Exactly!
+$XASTART(22,8)
+$PAUSE
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+Eek! I knew it!!
+$XASTART(8,13)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+#008
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$WIND(1)
+;Branch event 2
+;Narrator
+$EVENT(16)
+Which path will you choose?
+;	$WIND(1,O)
+;Go to the north gorge -> C
+;Go to the south forest -> D
+$PAUSE
+$SETMENU(2,North gorge,South forest)
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(011)
+IF(1)
+	$J(012)
+
+#009
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(1,1)
+$FCr(14,14)
+$WIND(3)
+;B:
+;Olive vs Charmy (street corner)
+;Charmy
+If you want to be called an elegant lady, then you absolutely have to be a good dancer!
+$XASTART(29,0)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+Is that so?
+$XASTART(8,14)
+$PAUSE
+$WIND(3)
+;Charmy
+You're on your way to dance class too, aren't you?
+$XASTART(29,1)
+$PAUSE
+$WIND(0)
+;Olive (troubled)
+$FClC(7)
+No, that's not really it...
+$XASTART(8,15)
+$PAUSE
+$WIND(3)
+;Charmy
+There's no use hiding it. But first, you'll have a match with me!
+$XASTART(29,2)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+#010
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$WIND(1)
+;Branch event 3
+;Narrator
+$EVENT(16)
+Which path will you choose?
+;	$WIND(1,O)
+;Go to the south forest -> D
+;Go to the west square -> E
+$PAUSE
+$SETMENU(2,South forest,West square)
+;$XASTART(0,0)
+$PAUSE
+$EVENT(O)
+$FDOUT()
+$PAUSE
+IF(0)
+	$J(012)
+IF(1)
+	$J(013)
+
+#011
+$FDIN()
+$TMLD(11)
+$PAUSE
+$FCl(1,1)
+$FCr(8,20)
+$WIND(3)
+;C:
+;Olive vs Dragon Youth (Dragon Valley)
+;Dragon Youth (dragon form, normal)
+Girl! This is the mouth of Dragon Valley. It is no place for the likes of a human!
+$XASTART(30,0)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+Huh? This is Dragon Valley? It's closer to town than I thought.
+$XASTART(9,0)
+$PAUSE
+$WIND(3)
+;Dragon Youth (dragon form, normal)
+This valley has been the home of my clan since the dawn of time.
+$XASTART(30,1)
+$PAUSE
+If unclean creatures like humans come in, they'll defile it!
+$XASTART(30,2)
+$PAUSE
+$WIND(0)
+;Olive (angry)
+$FClC(9)
+Wh-What did you say!?
+$XASTART(9,1)
+$PAUSE
+$WIND(3)
+;Dragon Youth (dragon form, normal)
+Well, if you absolutely must pass, I suppose I could let you through for a toll of 200 Gold.
+$XASTART(30,3)
+$PAUSE
+$WIND(0)
+;Olive
+$FClC(1)
+Good grief. All that swagger, and you're only after money.
+$XASTART(9,2)
+$PAUSE
+$WIND(3)
+;Dragon Youth (dragon form, normal)
+Say what you like. A young dragon must build up his hoard while he can. A happy old age doesn't pay for itself!
+$XASTART(30,4)
+$PAUSE
+$WIND(0)
+;Olive (angry)
+$FClC(9)
+Say what you like, you're no better than a bandit. I won't stand for it!
+$XASTART(9,3)
+$PAUSE
+:$FDOUT()
+:$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(014)
+
+#012
+$MPLAY(19)
+$FDIN()
+$TMLD(12)
+$PAUSE
+$FCl(1,1)
+$WIND(0)
+;D:
+;Olive vs Cait Sith (hut)
+;Olive
+Phew, I'm tired of walking. Let's take a little rest here.
+$XASTART(9,4)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+Oh? Is someone there?
+$XASTART(9,5)
+$PAUSE
+$WIND(0,O)
+$FCr(9,9)
+$VWAIT(1)
+$WIND(3)
+;Cat
+Well, well, young lady.
+$XASTART(26,0)
+$PAUSE
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+Th-The cat talked! I don't believe it!
+$XASTART(9,6)
+$PAUSE
+$WIND(3)
+;Cait Sith
+How rude. I am the faery Cait Sith, revered as a god by all of catkind.
+$XASTART(26,1)
+$PAUSE
+There is nothing strange at all in my understanding human speech.
+$XASTART(26,2)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+A cat faery?
+$XASTART(9,7)
+$PAUSE
+;Olive (happy)
+$FClC(8)
+Huh. That's weird.
+$XASTART(9,8)
+$PAUSE
+$WIND(3)
+;Cait Sith
+"Weird"!? Hmph. That is quite rude, you know.
+$XASTART(26,5)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+$J(014)
+
+#013
+$MPLAY(19)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(1,1)
+$FCr(3,3)
+$WIND(0)
+;E:
+;Olive vs Sylvie Vartan (street corner)
+;Olive (surprised)
+$FClC(2)
+Eek!
+$XASTART(9,9)
+$PAUSE
+$WIND(3)
+;Sylvie Vartan
+Girl, come any closer and you'll get hurt. Be gone.
+$XASTART(27,0)
+$PAUSE
+$WIND(0)
+;Olive (angry)
+$FClC(9)
+Swinging a blade around in the middle of the road? What kind of idiot does that?
+$XASTART(9,10)
+$PAUSE
+$WIND(3)
+;Sylvie Vartan
+You dare mock me!?
+$XASTART(27,2)
+$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+;$FDOUT()
+;$PAUSE
+$GETCHR(0)
+$J(014)
+
+#014
+$MPLAY(19)
+$FDIN()
+$TMLD(13)
+$PAUSE
+$FCl(1,1)
+$WIND(1)
+;Before the boss battle (castle square)
+;Narrator
+Well... at long last, %1 reached the square in front of the castle.
+$PAUSE
+$WIND(1,O)
+$WIND(0)
+;Olive
+Phew, getting here was hard work.
+$XASTART(9,11)
+$PAUSE
+$WIND(0,O)
+$WIND(1)
+;Narrator
+$XASTART(99,0)
+And just then...
+$PAUSE
+$FClC(1)
+$ACTLOAD(8)
+;	SE: rumble
+;	(screen shakes)
+$SE(0)
+;$ACTLOAD(0)
+;Narrator
+Hm? Earthquakes are rare in this kingdom, deep in the heart of the continent...
+$PAUSE
+Oh! A great crack is opening at %1's feet!
+$PAUSE
+$SE(1)
+$ACTLOAD(10)
+$WIND(1,O)
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+Eeek!?
+;	(screen fades to black)
+$XASTART(9,12)
+$PAUSE
+$WIND(0,O)
+$FDOUT()
+$PAUSE
+$VWAIT(1)
+$ACTLOAD(10)
+$VWAIT(1)
+
+#015
+$FDIN()
+$TMLD(14)
+$PAUSE
+$FCr(17,17)
+$VWAIT(1)
+$WIND(3)
+;Olive vs Mole Prince (underground)
+;Mole Prince
+Good day, lovely young lady.
+$XASTART(34,0)
+$PAUSE
+$WIND(3,O)
+$FCl(1,1)
+$VWAIT(1)
+$WIND(0)
+;Olive (uneasy)
+$FClC(11)
+Where am I? Am I still alive?
+$XASTART(9,13)
+$PAUSE
+$WIND(3)
+;Mole Prince
+There, there, you're quite all right now. It was only a small accident.
+$XASTART(34,1)
+$PAUSE
+And how lucky I am! Thanks to it, I've met a beautiful young lady like you.
+$XASTART(34,2)
+$PAUSE
+$WIND(0)
+;Olive (shy)
+$FClC(6)
+Oh, w-well... flattery won't get you anywhere, you know...
+$XASTART(9,14)
+$PAUSE
+$WIND(3)
+;Mole Prince
+Forgive me for not introducing myself sooner. I am, in fact, the prince of the Underground Kingdom.
+$XASTART(34,3)
+$PAUSE
+Young lady, this must be fate. Would you do me the honor of marrying me?
+$XASTART(34,4)
+$PAUSE
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+...What do I do? I've just been proposed to by someone from underground!
+$XASTART(9,15)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(2)
+
+#016
+$MPLAY(19)
+$FDIN()
+$TMLD(14)
+$PAUSE
+$ACTLOAD(1)
+$FCl(1,1)
+$FCr(18,18)
+$WIND(3)
+;Challenger battle
+;Maria vs Flutter (underground)
+;Flutter
+Hold it right there!
+$XASTART(37,4)
+$PAUSE
+$WIND(0)
+;Olive
+First people from underground, and now a faery comes flying in... What a day this is...
+$XASTART(10,0)
+$PAUSE
+$WIND(3)
+;Flutter
+Wait, wait! Are you really going to become a princess of the Underground Kingdom?
+$XASTART(37,5)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+Huh?
+$XASTART(10,1)
+$PAUSE
+;Olive (shy)
+$FClC(6)
+That's none of a faery's business, is it?
+$XASTART(10,2)
+$PAUSE
+$WIND(3)
+;Flutter
+Don't you want to try living a different kind of life?
+$XASTART(38,2)
+$PAUSE
+$WIND(0)
+;Olive
+$FClC(1)
+Well...
+$XASTART(10,3)
+$PAUSE
+$WIND(3)
+;Flutter
+If you take the Hard Course, a different future will open up for you!
+$XASTART(38,3)
+$PAUSE
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+Huh? Really!?
+$XASTART(10,4)
+$PAUSE
+$WIND(3)
+;Flutter
+But to get there, you'll have to beat Flutter first!
+$XASTART(37,8)
+$PAUSE
+;Flutter (smug)
+$FCrC(5)
+Otherwise, you'd never make it through the Hard Course!
+$XASTART(37,9)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(1)
+IF(1)
+	$J(017)
+IF(0)
+	$J(018)
+
+#017
+$MPLAY(14)
+$FDIN()
+$TMLD(14)
+$PAUSE
+$FCl(1,1)
+$FCr(18,21)
+$VWAIT(1)
+$WIND(3)
+;After the battle
+;If the daughter wins:
+;Flutter (exhausted)
+You did it... young lady...
+$XASTART(38,4)
+$PAUSE
+$FCrC(2)
+Go on, then. Off to the Hard Course...
+;- Normal course ending from here: to the normal version
+$XASTART(37,11)
+$PAUSE
+$FDOUT()
+$PAUSE
+$END(5)

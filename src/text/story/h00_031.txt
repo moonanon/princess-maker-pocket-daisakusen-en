@@ -1,0 +1,168 @@
+;Princess Maker
+;Pocket Operation
+;Scenario: Princess Maker Yumemiru Yousei
+;○○○ is the daughter's name
+;Part 1: Easy course
+
+;Opening (image)
+;Narrator
+#001
+$MPLAY(18)
+$FDIN()
+$TMLD(2)
+$PAUSE
+$WIND(1)
+"I want to be a human princess!"
+$PAUSE
+With that dream in her heart, a girl came to you from the faery realm.
+$PAUSE
+But for now, her future is anyone's guess.
+$PAUSE
+She's at the age where she wants to dress up nicely and take the lessons that catch her interest...
+$PAUSE
+And so, working part-time and going to school, she spends her days like any ordinary fifteen-year-old girl.
+$PAUSE
+Then, one day...
+$PAUSE
+$WIND(1,O)
+$FDOUT()
+$PAUSE
+
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(2,2)
+$FCr(12,12)
+$VWAIT(1)
+$WIND(3)
+;Lisa vs Ariel (street corner)
+;Ariel
+Hi there! Out shopping?
+$XASTART(22,9)
+$PAUSE
+$WIND(0)
+;Lisa
+Oh, Ariel!
+$XASTART(14,4)
+$PAUSE
+$WIND(3)
+;Ariel
+You look like you're having fun. Can I come along?
+$XASTART(22,10)
+$PAUSE
+$WIND(0)
+;Lisa
+Sure, but I have an errand to run. Will you come with me?
+$XASTART(14,5)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(8)
+$PAUSE
+$FCl(2,2)
+$FCr(6,6)
+$VWAIT(1)
+$WIND(0)
+;Lisa vs Patricia (uptown)
+;Lisa
+Um, this is where I'm supposed to deliver this, right?
+$XASTART(14,6)
+$PAUSE
+$WIND(3)
+;Patricia
+Oh? And what do you want? This is no place for a common girl like you.
+$XASTART(31,13)
+$PAUSE
+$WIND(0)
+;Lisa (angry)
+$FClC(9)
+What did you say!?
+$XASTART(14,7)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(9)
+$PAUSE
+$FCl(2,2)
+$FCr(11,11)
+$WIND(0)
+;Lisa vs Faery Queen (uptown)
+;Lisa (surprised)
+$FClC(2)
+Oh! Y-You're...
+$XASTART(14,8)
+$PAUSE
+$WIND(3)
+;Faery Queen
+It has been a long time. I see you are working hard in the human world.
+$XASTART(36,11)
+$PAUSE
+$WIND(0)
+;Lisa (tense)
+$FClC(5)
+Y-Yes, Your Majesty.
+$XASTART(14,9)
+$PAUSE
+$WIND(3)
+;Faery Queen
+But if you stumble in a place like this, the road to becoming a princess is still long...
+$XASTART(36,12)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(2)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(9)
+$PAUSE
+$FCl(2,2)
+$FCr(11,11)
+$VWAIT(1)
+$WIND(3)
+;After the game
+;Faery Queen
+You have grown a great deal in this world, I see. Now, go on to the next level.
+$XASTART(36,13)
+$PAUSE
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(1)
+$WIND(1)
+$XASTART(99,0)
+;Narrator
+And so...
+$PAUSE
+Your daughter, %2, will no doubt work harder than ever to draw closer to her ambition... no, her dream.
+$PAUSE
+But a long road of trials lay ahead of her...
+$PAUSE
+$WIND(1,O)
+$ACTLOAD(30)
+$FDOUT()
+$PAUSE
+$END(0)

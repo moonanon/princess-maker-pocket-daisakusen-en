@@ -1,0 +1,214 @@
+;Princess Maker
+;Pocket Operation
+;Scenario: Princess Maker 2
+;○○○ is the daughter's name
+;Part 1: Easy course
+;Opening (image)
+;Narrator
+#001
+$MPLAY(17)
+$FDIN()
+$TMLD(1)
+$PAUSE
+$WIND(1)
+One night, beneath a sky full of shining stars, the god of the heavens entrusted you with a daughter.
+$PAUSE
+She was a girl with a pure, innocent soul, raised in the heavens and untouched by the grime of the earth.
+$PAUSE
+"Raise this girl into a fine young woman." From that day on, that became the goal of your life.
+$PAUSE
+Happily, with Cube the butler's help, your daughter spends full days taking lessons and working hard at her part-time jobs.
+$PAUSE
+Then, one day...
+$PAUSE
+$WIND(1,O)
+$FDOUT()
+$PAUSE
+
+;Olive vs Ariel (street corner)
+$FDIN()
+$TMLD(7)
+$PAUSE
+$FCl(1,1)
+$FCr(12,12)
+$VWAIT(1)
+$WIND(3)
+;Ariel
+Hey, you there!
+$XASTART(22,6)
+$PAUSE
+$WIND(0)
+;Olive
+Yes, what is it?
+$XASTART(7,2)
+$PAUSE
+$WIND(3)
+;Ariel
+The martial arts school in town is taking on new students right now. How about it?
+$XASTART(22,1)
+$PAUSE
+$WIND(0)
+;Olive
+Martial arts training, huh? That might be nice.
+$XASTART(7,3)
+$PAUSE
+$WIND(3)
+;Ariel
+Then why not try a trial lesson?
+$XASTART(22,7)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Olive vs Patricia (street corner)
+;Patricia
+$MPLAY(19)
+$FDIN()
+$TMLD(8)
+$PAUSE
+$FCl(1,1)
+$FCr(6,6)
+$VWAIT(1)
+$WIND(3)
+Oh, just the person I wanted to see. Hey, you!
+$XASTART(31,8)
+$PAUSE
+$WIND(0)
+;Olive
+What is it, Patricia?
+$XASTART(7,4)
+$PAUSE
+$WIND(3)
+;Patricia
+I won't stand for any girl in this town getting more attention than me.
+$XASTART(31,9)
+$PAUSE
+$WIND(0)
+;Olive (doubtful)
+$FClC(4)
+What's that supposed to mean?
+$XASTART(7,5)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(0)
+
+;Olive vs Faery Queen (outskirts)
+;Faery Queen
+$MPLAY(19)
+$FDIN()
+$TMLD(9)
+$PAUSE
+$FCl(1,1)
+$FCr(11,11)
+$VWAIT(1)
+$WIND(3)
+Wait a moment...
+$XASTART(36,0)
+$PAUSE
+$WIND(0)
+;Olive (doubtful)
+$FClC(4)
+Lots of people seem to be stopping me today.
+$XASTART(7,6)
+$PAUSE
+$WIND(3)
+;Faery Queen
+If you wish to go any further, you must first hear what I have to say.
+$XASTART(36,1)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+...Who is she?
+$XASTART(7,7)
+$PAUSE
+$WIND(3)
+;Faery Queen
+It is only natural that you do not remember me. But you and I have met before, in the heavens...
+$XASTART(36,7)
+$PAUSE
+;$FDOUT()
+;$PAUSE
+$WIND(0,O)
+$WIND(3,O)
+$FCl(O)
+$FCr(O)
+$VWAIT(128)
+$GETCHR(2)
+
+$MPLAY(19)
+$FDIN()
+$TMLD(9)
+$PAUSE
+$FCl(1,1)
+$FCr(11,11)
+$VWAIT(1)
+$WIND(3)
+;After the battle
+;Faery Queen
+Mm... well done. You should be able to go on to the next level... a higher course...
+$XASTART(36,8)
+$PAUSE
+$WIND(0)
+;Olive (puzzled)
+$FClC(3)
+A higher course?
+$XASTART(7,8)
+$PAUSE
+$WIND(3)
+;Faery Queen
+You have it in you to become a princess.
+$XASTART(36,9)
+$PAUSE
+$WIND(0)
+;Olive (doubtful)
+$FClC(4)
+...Me? Become a princess?
+$XASTART(7,9)
+$PAUSE
+$WIND(3)
+;Faery Queen
+With effort, dreams come true. Farewell...
+$XASTART(36,10)
+$PAUSE
+$WIND(3,O)
+$FCr(O)
+$VWAIT(1)
+$WIND(0)
+;Olive (surprised)
+$FClC(2)
+Ah, wait, please!
+$XASTART(7,10)
+$PAUSE
+How do I become a princess? Tell me more!
+$XASTART(7,11)
+$PAUSE
+$WIND(0,O)
+$XASTART(99,0)
+$WIND(1)
+;Narrator
+And so...
+$PAUSE
+From that day on, %1's fate changed greatly.
+$PAUSE
+Will the day truly come when your daughter becomes a princess?
+$PAUSE
+$WIND(1,O)
+$FCl(O)
+$VWAIT(1)
+$ACTLOAD(30)
+$FDOUT()
+$PAUSE
+$END(0)

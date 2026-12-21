@@ -1,0 +1,56 @@
+# Disc images, savestates and build output
+*.bin
+*.cue
+*.iso
+*.img
+*.chd
+*.ecm
+*.mcd
+*.mcr
+*.srm
+roms/
+build/
+__pycache__/
+.show-your-work/
+
+# Local only
+reference/
+src/gamefix/
+src/text/*
+!src/text/script-en.json
+!src/text/known-problems.json
+!src/text/story/
+*.sstate
+
+# Local test patches: nothing is released as a patch
+dist/
+*.xdelta
+
+# pictures drawn over the game's art: made from the disc by every build
+src/gfx/*.png
+.venv/
+
+# Tools: only what is listed here is part of the repo
+tools/*
+!tools/README.md
+!tools/exe
+!tools/gfx
+!tools/rom
+!tools/text
+tools/exe/*
+!tools/exe/disasm.py
+tools/gfx/*
+!tools/gfx/label.py
+!tools/gfx/logo.py
+!tools/gfx/tim.py
+tools/rom/*
+!tools/rom/build.py
+!tools/rom/disc.py
+!tools/rom/sector.py
+!tools/rom/vwf.py
+tools/text/*
+!tools/text/dump_script.py
+!tools/text/dump_story.py
+!tools/text/en_text.py
+!tools/text/story_text.py
+!tools/text/checks.py
