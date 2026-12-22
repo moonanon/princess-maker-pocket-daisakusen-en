@@ -19,6 +19,33 @@
   "text": "Stereo",
   "style": "pink"
  },
+ "H00_01b61d8_4.png": {
+  "text": "Off",
+  "style": "pink",
+  "pt": 11
+ },
+ "H00_01f99d8_4.png": {
+  "text": "On",
+  "style": "pink",
+  "pt": 11
+ },
+ "H00_01fa1d8_4.png": {
+  "text": "Both",
+  "style": "pink",
+  "pt": 11
+ },
+ "H00_01fa9d8_4.png": {
+  "bg": "#EEDECD",
+  "text": "Text",
+  "style": "pink",
+  "pt": 11
+ },
+ "H00_01fb1d8_4.png": {
+  "bg": "#F6DECD",
+  "text": "Voice",
+  "style": "pink",
+  "pt": 11
+ },
  "H00_01a61d8_4.png": {
   "style": "overlay",
   "clear": [
@@ -363,7 +390,7 @@
    [
     92,
     9,
-    "○:Next   ×:Back   START:Return"
+    "×:Next   ○:Back   START:Return"
    ]
   ]
  },
@@ -705,12 +732,12 @@
    [
     38,
     2,
-    "○:Next"
+    "×:Next"
    ],
    [
     133,
     2,
-    "×:Back"
+    "○:Back"
    ],
    [
     262,
@@ -737,12 +764,12 @@
    [
     48,
     12,
-    "○:Next"
+    "×:Next"
    ],
    [
     143,
     12,
-    "×:Back"
+    "○:Back"
    ],
    [
     272,

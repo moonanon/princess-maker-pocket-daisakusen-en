@@ -21,7 +21,11 @@ PATCH_DIR = "src/patches"
 BUILD = "build/vwf"
 TOP = 3                          # English font row drawn at the game's row 0 (caps 4-12 -> 1-9, descenders -> 10-11)
 # patch site -> the original instructions it replaces (checked before writing); the cave must be zero
-SITES = {".hook": struct.pack("<2I", 0x90830000, 0), ".adv": struct.pack("<I", 0x94633DD8), ".cave": None}
+SITES = {".hook": struct.pack("<2I", 0x90830000, 0), ".adv": struct.pack("<I", 0x94633DD8), ".cave": None,
+         # the pad's two button bytes joined and inverted: sll v0,v0,8 / nor v0,v0,a3 (digital), v1 / a0 (analog)
+         ".dig1": struct.pack("<2I", 0x00021200, 0x00471027), ".dig2": struct.pack("<2I", 0x00021200, 0x00471027),
+         ".ana1": struct.pack("<2I", 0x00031A00, 0x00641827), ".ana2": struct.pack("<2I", 0x00031A00, 0x00641827),
+         ".arrow": struct.pack("<2H", 0x20, 0x40)}
 
 # ASCII characters with no full-width glyph in the font borrow one English won't use (the glyph is redrawn).
 BORROW = {".": "◇", "-": "◆", "'": "△", '"': "▲", ";": "▼", "*": "゛", "+": "゜", "<": "［", ">": "］", "=": "々",

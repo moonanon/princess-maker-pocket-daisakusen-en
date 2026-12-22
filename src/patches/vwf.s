@@ -228,3 +228,48 @@ codes:                              # ASCII 20-7E -> the 2-byte code drawn for i
 	.include "vwf-codes.s"
 widths:                             # ASCII 20-7E -> advance in pixels
 	.include "vwf-widths.s"
+
+# Cross confirms and Circle cancels: the pad read joins its two button bytes here, with Circle's bit (0x20) and Cross's
+# (0x40) swapped. The right stick's button bits are added after this, so the stick spins as before.
+	.balign 4
+paddig:                             # v0 = first byte, a3 = second -> v0
+	sll   $v0, $v0, 8
+	nor   $v0, $v0, $a3
+	srl   $t0, $v0, 1
+	xor   $t0, $t0, $v0
+	andi  $t0, $t0, 0x20            # set when the two buttons differ
+	xor   $v0, $v0, $t0
+	sll   $t0, $t0, 1
+	jr    $ra
+	xor   $v0, $v0, $t0
+padana:                             # v1 = first byte, a0 = second -> v1
+	sll   $v1, $v1, 8
+	nor   $v1, $v1, $a0
+	srl   $t0, $v1, 1
+	xor   $t0, $t0, $v1
+	andi  $t0, $t0, 0x20
+	xor   $v1, $v1, $t0
+	sll   $t0, $t0, 1
+	jr    $ra
+	xor   $v1, $v1, $t0
+
+	.section .dig1, "ax"
+	jal   paddig
+	nop
+
+	.section .ana1, "ax"
+	jal   padana
+	nop
+
+	.section .dig2, "ax"
+	jal   paddig
+	nop
+
+	.section .ana2, "ax"
+	jal   padana
+	nop
+
+# The tutorial's demo plays recorded pad words (Circle's bit first) and points at the button that does the same on the
+# drawn pad: that is Cross now, and Circle for the Cross bit.
+	.section .arrow, "a"
+	.2byte 0x40, 0x20

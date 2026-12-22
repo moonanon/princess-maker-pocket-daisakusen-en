@@ -64,7 +64,7 @@ def patch_exe(exe, en, gates):
             continue
         entry = record(original, int(key, 16))
         try:
-            data = encode(text, entry["jp"])
+            data = encode(text, entry["jp"], int(key, 16))
         except ValueError as err:
             errors.append(f"{key}: {err}")
             continue

@@ -51,7 +51,7 @@ tutorial.
 
 A falling-jewel puzzle game with a twist: your field has a back row as well as a front one.
 
-**Controls.** Move with the D-pad (or the left stick); press down to drop faster. **O** and **X** spin the falling
+**Controls.** Cross (**X**) confirms and Circle (**O**) cancels, the other way round from the Japanese game. Move with the D-pad (or the left stick); press down to drop faster. **X** and **O** spin the falling
 gems 90 degrees one way or the other. **L1/L2** spin them on the up-down axis and **R1/R2** roll them away from you
 on the side axis. With an analog pad the right stick spins too.
 
@@ -61,7 +61,7 @@ the **Pocket**, where just **two** of one colour in a row will vanish. Pile gems
 **Battles.** A chain, or a big clear, drops **ice balls** on your rival's field. Ice balls never clear by themselves:
 clear gems next to one to burst it. Special gems can turn a match around: the **Bomb** clears everything within 3
 squares, the **Cross Bomb** clears its whole row and column, and the **Bonus** gem clears every gem the colour of the
-one it lands on. Line up the slot reels (press O three times) for a bonus.
+one it lands on. Line up the slot reels (press X three times) for a bonus.
 
 **Rules** on the main menu walks through all of this in the game itself.
 

@@ -5,7 +5,7 @@
 # not in the PNG: every build draws them again from the disc.
 # Styles:
 #   pink: parchment background, pale pink letters with a pink glow (difficulty, mono/stereo); the original's
-#         right-hand columns (a pink selection bar on some labels) are kept.
+#         right-hand columns (a pink selection bar on some labels) are kept. Optional "pt" (the height - 7), "bg".
 #   overlay: keep the original image, clear the box "clear": [x, y, w, h] to transparent, then draw each of
 #            "texts": [[centre x, top y, "text"], ...] (small captions on bigger pictures). Optional "pt" (9),
 #            "ink" (#081010) and "edge" (#B4AC9C, a 1.5px outline under the ink), "font" (Liberation-Sans-Bold),
@@ -31,12 +31,12 @@ def size(path):
     return map(int, out.stdout.split())
 
 
-def draw(src, dst, text, style):
-    s = STYLES[style]
+def draw(src, dst, text, style, pt=None, bg=None):
+    s = STYLES[style] | ({"bg": bg} if bg else {})
     w, h = size(src)
     inner = w - s["keep_right"]
     font = FONT
-    pt = h - 7
+    pt = pt or h - 7
     text_args = ["-font", font, "-pointsize", str(pt), "-gravity", "center", "-kerning", "0"]
     subprocess.run([
         "magick", "-size", f"{inner}x{h}", f"xc:{s['bg']}",
@@ -81,7 +81,7 @@ def main():
         if spec["style"] == "overlay":
             overlay(os.path.join(tim, name), os.path.join(out, name), spec)
         else:
-            draw(os.path.join(tim, name), os.path.join(out, name), spec["text"], spec["style"])
+            draw(os.path.join(tim, name), os.path.join(out, name), spec["text"], spec["style"], spec.get("pt"), spec.get("bg"))
         print(name, spec.get("text") or [t[2] for t in spec["texts"]])
 
 
