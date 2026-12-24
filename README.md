@@ -6,7 +6,8 @@ An English translation of *Princess Maker: Pocket Daisakusen*, the 1998 PlayStat
 Maker series.
 
 This repository holds the translation's source: the patch code, the English script, the fonts and the tools that build
-an English disc from **your own copy** of the game. It does not contain the game, and no patch file is released.
+an English disc from **your own copy** of the game. It does not contain the game. BPS patches are available in
+[releases](https://github.com/moonanon/princess-maker-pocket-daisakusen-en/releases).
 
 The script is localized rather than translated word for word, in the same house style as my other PM patches:
 [*Legend of Another World*](https://github.com/moonanon/princess-maker-another-world-en) and
@@ -64,6 +65,16 @@ squares, the **Cross Bomb** clears its whole row and column, and the **Bonus** g
 one it lands on. Line up the slot reels (press X three times) for a bonus.
 
 **Rules** on the main menu walks through all of this in the game itself.
+
+## Applying the patch
+
+You'll need your own dump of the game (Track 1 is 196,791,840 bytes, md5 `70f4d19c4f5b904ce3e92592ed87605f`) and a BPS patcher like [Flips](https://github.com/Alcaro/Flips). Grab the
+`.bps` file from the [latest release](https://github.com/moonanon/princess-maker-pocket-daisakusen-en/releases/latest), open it in Flips, pick your
+dump, and it'll save a patched copy. If Flips says the patch isn't intended for your file, you've got a
+different version of the game or a bad dump.
+
+The patch is for Track 1, since Track 2 is just audio and doesn't change. The easiest way is to make a copy of the disc
+folder and replace Track 1 in it with the patched file, using the same file name so that the `.cue` still finds it.
 
 ## Requirements
 

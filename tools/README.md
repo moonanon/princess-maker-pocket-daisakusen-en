@@ -8,7 +8,7 @@ included). Each file's first comment says what it does and how to run it.
     python3 tools/rom/build.py                       # -> build/pocket-daisakusen-en.cue
 
 It needs the disc in `roms/`, what is in the repository, and the tools listed in the top README. With `xdelta3`
-installed it also writes `dist/pocket-daisakusen-en.xdelta` for local testing; patches are not released. The dumpers
+installed it also writes `dist/pocket-daisakusen-en.xdelta` for local testing; this is not the released patch. The dumpers
 in `text/` and `gfx/tim.py extract` are for working on the translation; the build does not need their output.
 
 ## rom/: reading the disc and building the patch

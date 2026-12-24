@@ -222,7 +222,7 @@ def main():
 
     print(f"{out_bin}\n{OUT}.cue\n{len(en)} lines, {scripts} story scripts, {images} images, {len(errors)} skipped")
     print(f"md5 {md5(out_bin)}")
-    if shutil.which("xdelta3"):  # a local patch for testing; patches are not released
+    if shutil.which("xdelta3"):  # a local patch for testing; this is not the released patch
         os.makedirs("dist", exist_ok=True)
         subprocess.run(["xdelta3", "-f", "-e", "-9", "-s", base, out_bin, DIST], check=True)
 
