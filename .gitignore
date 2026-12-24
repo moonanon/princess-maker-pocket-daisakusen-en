@@ -42,6 +42,8 @@ tools/exe/*
 tools/gfx/*
 !tools/gfx/label.py
 !tools/gfx/logo.py
+!tools/gfx/lettering.py
+!tools/movie/
 !tools/gfx/tim.py
 tools/rom/*
 !tools/rom/build.py

@@ -11,6 +11,17 @@ It needs the disc in `roms/`, what is in the repository, and the tools listed in
 installed it also writes `dist/pocket-daisakusen-en.xdelta` for local testing; this is not the released patch. The dumpers
 in `text/` and `gfx/tim.py extract` are for working on the translation; the build does not need their output.
 
+## movie/
+
+The opening in English: subtitles for the song, and the title logo drawn again.
+
+    .venv/bin/python tools/movie/make.py   # -> build/movie/OPENING.sectors, which rom/build.py puts on the disc
+
+- `captions.py`: the lines and their times.
+- `card.py`: the logo: how it fades and moves, and the picture behind it.
+- `make.py`: draws them and encodes the changed frames, each into the sectors it had. `--preview OUT.png` shows them.
+- `mdec.py`, `pixels.py`: the PlayStation's movie format, read and written.
+
 ## rom/: reading the disc and building the patch
 
 - `disc.py`: the ISO 9660 filesystem of a raw PlayStation track.

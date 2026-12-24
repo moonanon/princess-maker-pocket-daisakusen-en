@@ -1,96 +1,122 @@
-# The English title logo: "Princess Maker: Pocket Operation" over the original's leaf wreath.
-#   python3 tools/gfx/logo.py [build/tim] [build/gfx]   (build.py runs it)
-# The Japanese letters are painted out (filled from the wreath around them), then the English is drawn in the
-# original's colours: a small red title with a gold edge on top, the big name in bevelled blue with a navy edge.
-# build.py maps the PNG back onto the TIM's 256-colour palette.
-import os
+"""The English title logo: "Princess Maker: Pocket Operation" on the original's leaf wreath.
+    python3 tools/gfx/logo.py [build/tim] [build/gfx]   (build.py runs it)
+Only the Japanese strokes are masked and filled (OpenCV); the wreath's leaves and shading stay the disc's own. build.py
+maps the PNG back onto the TIM's 256-colour palette."""
 
-import numpy as np
+import os
 import sys
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+import cv2
+import numpy as np
+from PIL import Image, ImageFilter
 
-NAME = "H00_01cf9d8_8.png"   # the logo on its own, 280x71
-BACKDROPS = ["H00_01d49d8_8.png", "H00_025d814_8.png"]   # the title screen, logo painted in at 274x69 (24, 49)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lettering import S, down, ell, grow, lay, letters, shift
+
+NAME = "H00_01cf9d8_8.png"  # the logo on its own, 280x71
+BACKDROPS = ["H00_01d49d8_8.png", "H00_025d814_8.png"]  # the title screen, logo painted in at 274x69 (24, 49)
 AT, SIZE = (24, 49), (274, 69)
-SUB, MAIN = "PRINCESS MAKER", "Pocket Operation"
+CURLS = (41, 12, 7), (45, 19.5, 6.5), (50, 27, 6.5), (59, 31, 6), (69, 32, 6.5), (78, 30, 7)
+MAIN, SUB = (24, 16, 256, 61), (82, 1, 198, 17)  # where the two lines go
 
 
-def font(pt):
-    return ImageFont.truetype("src/font/comfortaa-bold.otf", pt)
+def clear(a):
+    r, g, b = (a[..., i].astype(int) for i in range(3))
+    al = a[..., 3] > 0
+    y, x = np.mgrid[: a.shape[0], : a.shape[1]]
+    blue = grow((b > r + 25) & (b > g - 10) & (b > 70) & al, 3)
+    red = al & (y < 20) & (x >= 80) & (x < 200) & ~((y >= 17) & (g > r - 60) & (r < 235) & (g > 90))
+    m = (blue | red) & al
+    A = (
+        cv2.inpaint(
+            (al * 255).astype(np.uint8),
+            (m | (al & (y < 20) & (x >= 80) & (x < 200))).astype(np.uint8) * 255,
+            4,
+            cv2.INPAINT_NS,
+        )
+        > 140
+    )
+    rgb = cv2.inpaint(a[..., :3].copy(), (m | ~al).astype(np.uint8) * 255, 3, cv2.INPAINT_TELEA)
+    # the silhouette the letters hid: round off, drop specks, and give it the wreath's golden rim, lit from the top left
+    soft = cv2.GaussianBlur(A.astype(np.float32), (0, 0), 2.2) > 0.5
+    near = grow(m, 5) | (np.add.outer(np.arange(a.shape[0]) * 0, np.arange(a.shape[1])) >= 45) & (
+        np.arange(a.shape[0])[:, None] < 16
+    ) & grow(m, 15)
+    y, x = np.mgrid[: a.shape[0], : a.shape[1]]  # beside the first letter the leaves end in curls, as elsewhere
+    curls = np.any([np.hypot(x - cx, y - cy) < r for cx, cy, r in CURLS], 0)
+    soft = np.where((x >= 42) & (x < 84) & (y < 34), curls | (y >= 33), soft)
+    A = np.where(near, soft, al)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(A.astype(np.uint8))
+    A = np.isin(lab, [i for i in range(1, n) if st[i, 4] > 150])
+    new = near & A
+    rgb = cv2.inpaint(rgb, (m | ~al).astype(np.uint8) * 255, 3, cv2.INPAINT_TELEA).astype(float)
+    d = cv2.distanceTransform(np.pad(A, 1).astype(np.uint8), cv2.DIST_L2, 5)[1:-1, 1:-1]
+    gy, gx = np.gradient(cv2.GaussianBlur(A.astype(np.float32), (0, 0), 1.5))
+    side = (gx + gy) / np.maximum(np.hypot(gx, gy), 1e-3) / 1.414  # 1 on the lit side
+    gold = np.array((215, 170, 75)) + side[..., None] * np.array((35, 55, 50))
+    k = (np.clip(3.2 - d, 0, 1) * new * (rgb.sum(-1) < 560))[..., None]
+    rgb = rgb * (1 - k) + gold * k
+    rgb = rgb.clip(0, 255).astype(np.uint8)
+    return np.dstack([rgb, (A * 255).astype(np.uint8)]), m
 
 
-def paint_out(im):
-    """Blue letters (and the small red title's band) -> the colours around them, growing inwards."""
-    w, h = im.size
-    px = im.load()
-    hole = set()
-    for y in range(h):
-        for x in range(w):
-            r, g, b, a = px[x, y]
-            if a and ((b > r + 40 and b > 110) or (max(r, g, b) < 110 and b >= g and b >= r)):
-                hole.add((x, y))   # blue letters and their navy edges and shadow
-            elif y < 19 and 80 <= x < 200 and a:
-                px[x, y] = (0, 0, 0, 0)   # above the wreath: nothing but the small title
-    hole |= {(x + dx, y + dy) for x, y in hole for dx in (-1, 0, 1) for dy in (-1, 0, 1)
-             if 0 <= x + dx < w and 0 <= y + dy < h and px[x + dx, y + dy][3]}   # and their soft edge
-    while hole:
-        done = {}
-        for x, y in hole:
-            n = [px[x + dx, y + dy] for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))
-                 if 0 <= x + dx < w and 0 <= y + dy < h and (x + dx, y + dy) not in hole]
-            if n:
-                done[(x, y)] = tuple(sum(c[i] for c in n) // len(n) for i in range(4))
-        if not done:
-            break
-        for p, c in done.items():
-            px[p] = c
-            hole.discard(p)
-    return im
+def big(base, box, sub):
+    h, w = base.shape[:2]
+    o = base.astype(float)
+    m = letters((w, h), "Pocket Operation", box, 1000, 0.25, 2)
+    fat = cv2.dilate(m, ell(int(2.6 * S) | 1))
+    yy = (np.arange(h)[:, None] - box[1]) / (box[3] - box[1])
+    sh = cv2.GaussianBlur(np.maximum(shift(fat, 1, 1), shift(fat, 2.5, 2.5)), (0, 0), 0.5 * S)
+    o = lay(o, down(sh) / 255 * 0.92, (20, 18, 24))
+    o = lay(o, down(fat) / 255, np.dstack([np.full((h, w), v, float) for v in (10, 70, 190)]) + 0)
+    mid = cv2.dilate(m, ell(int(0.9 * S) | 1))
+    o = lay(o, down(mid) / 255, (30, 150, 255))
+    ramp = np.clip(yy, 0, 1)[..., None] * np.array((22, 140, 205)) + (1 - np.clip(yy, 0, 1)[..., None]) * np.array(
+        (95, 228, 245)
+    )
+    ramp = np.broadcast_to(ramp, (h, w, 3))
+    core = cv2.erode(m, ell(int(0.8 * S) | 1))
+    o = lay(o, down(core) / 255, ramp)
+    lit = np.clip(core.astype(int) - shift(core, 0.9, 0.9), 0, 255)
+    o = lay(o, down(cv2.GaussianBlur(lit.astype(np.uint8), (0, 0), 0.2 * S)) / 255 * 0.8, (205, 250, 255))
+    s = letters((w, h), "Princess Maker", sub, 900, 0.5, 1)
+    rim = cv2.dilate(s, ell(int(3.4 * S) | 1))
+    o = lay(o, down(cv2.GaussianBlur(shift(rim, 1, 1), (0, 0), 0.4 * S)) / 255 * 0.8, (60, 30, 10))
+    o = lay(
+        o,
+        down(rim) / 255,
+        np.broadcast_to(
+            np.array((255, 240, 140))
+            + np.clip((np.arange(h)[:, None, None] - sub[1]) / 14, 0, 1) * np.array((-35, -65, -80)),
+            (h, w, 3),
+        ),
+    )
+    o = lay(
+        o,
+        down(s) / 255,
+        np.broadcast_to(
+            np.array((225, 50, 20))
+            + np.clip((np.arange(h)[:, None, None] - sub[1]) / 14, 0, 1) * np.array((-55, -35, -10)),
+            (h, w, 3),
+        ),
+    )
+    o[..., 3] = np.where(o[..., 3] > 120, 255, 0)
+    return o.clip(0, 255).astype(np.uint8)
 
 
-def text_layer(size, xy, text, f, fill_top, fill_bottom, edge, edge_w, shadow=None):
-    w, h = size
-    mask = Image.new("L", size)
-    ImageDraw.Draw(mask).text(xy, text, font=f, fill=255)
-    out = Image.new("RGBA", size)
-    if shadow:
-        sh = Image.new("L", size)
-        ImageDraw.Draw(sh).text((xy[0] + 2, xy[1] + 2), text, font=f, fill=255, stroke_width=edge_w,
-                                stroke_fill=255)
-        out.paste(Image.new("RGBA", size, shadow), (0, 0), sh)
-    ring = Image.new("L", size)
-    ImageDraw.Draw(ring).text(xy, text, font=f, fill=255, stroke_width=edge_w, stroke_fill=255)
-    out.paste(Image.new("RGBA", size, edge), (0, 0), ring)
-    grad = Image.new("RGBA", size)
-    top, bottom = mask.getbbox()[1], mask.getbbox()[3]
-    gd = ImageDraw.Draw(grad)
-    for y in range(h):
-        t = min(1, max(0, (y - top) / max(1, bottom - top)))
-        gd.line([(0, y), (w, y)], fill=tuple(int(a + (b - a) * t) for a, b in zip(fill_top, fill_bottom)) + (255,))
-    out.paste(grad, (0, 0), mask)
-    below = Image.new("L", size)      # each letter's top edge (no ink above it) gets a light rim: the bevel
-    below.paste(mask, (0, 1))
-    rim = Image.composite(Image.new("L", size, 0), mask, below)
-    out.paste(Image.new("RGBA", size, (220, 248, 255, 255)), (0, 0), rim)
-    return out
+def english(jp):
+    """The English logo from the Japanese one (an RGBA picture)."""
+    return Image.fromarray(big(clear(np.array(jp.convert("RGBA")))[0], MAIN, SUB))
 
 
 def main():
     tim = sys.argv[1] if len(sys.argv) > 1 else "build/tim"
     out = sys.argv[2] if len(sys.argv) > 2 else "build/gfx"
-    im = paint_out(Image.open(os.path.join(tim, NAME)).convert("RGBA"))
-    w, h = im.size
-    small, big = font(11), font(25)
-    sw = small.getbbox(SUB)[2]
-    im.alpha_composite(text_layer(im.size, ((w - sw) // 2, 2), SUB, small, (240, 60, 40), (190, 20, 20),
-                                  (250, 220, 80, 255), 1))
-    bw = big.getbbox(MAIN)[2]
-    im.alpha_composite(text_layer(im.size, ((w - bw) // 2, 24), MAIN, big, (150, 230, 255), (30, 100, 230),
-                                  (16, 32, 96, 255), 2, shadow=(8, 16, 48, 255)))
+    jp = Image.open(os.path.join(tim, NAME)).convert("RGBA")
+    im = english(jp)
     im.save(os.path.join(out, NAME))
     print(NAME, im.size)
-    old = Image.open(os.path.join(tim, NAME)).convert("RGBA").resize(SIZE, Image.BILINEAR)
+    old = jp.resize(SIZE, Image.BILINEAR)
     new = im.resize(SIZE, Image.LANCZOS)
     for name in BACKDROPS:
         bd = Image.open(os.path.join(tim, name)).convert("RGBA")

@@ -76,10 +76,14 @@ different version of the game or a bad dump.
 The patch is for Track 1, since Track 2 is just audio and doesn't change. The easiest way is to make a copy of the disc
 folder and replace Track 1 in it with the patched file, using the same file name so that the `.cue` still finds it.
 
+**The patch doesn't include the translated opening movie.** The English version is re-encoded from the game's own video, and I'd rather not
+distribute that. If you want it, you'll have to build the disc yourself by following the steps under
+[Building the English disc](#building-the-english-disc), which include making the movie.
+
 ## Requirements
 
 - Python 3.10 or later and the packages in [`requirements.txt`](requirements.txt): `pip install -r requirements.txt`
-- Fonts, all free and open-licensed (copies with their licences are in `src/font/`): [Comfortaa](https://fonts.google.com/specimen/Comfortaa), [Liberation Sans](https://github.com/liberationfonts/liberation-fonts), [Noto Sans CJK](https://github.com/notofonts/noto-cjk)
+- Fonts, all free and open-licensed (copies with their licences are in `src/font/`): [Nunito](https://fonts.google.com/specimen/Nunito), [Comfortaa](https://fonts.google.com/specimen/Comfortaa), [Liberation Sans](https://github.com/liberationfonts/liberation-fonts), [Noto Sans CJK](https://github.com/notofonts/noto-cjk)
 
 ## Building the English disc
 
@@ -96,6 +100,7 @@ repository folder:
 
     python3 -m venv .venv
     .venv/bin/pip install -r requirements.txt
+    .venv/bin/python tools/movie/make.py    # the opening with subtitles (optional, takes a minute or two)
     .venv/bin/python tools/rom/build.py
 
 On Windows use `py -m venv .venv`, `.venv\Scripts\pip` and `.venv\Scripts\python`. Windows is untested.
@@ -105,7 +110,7 @@ different version of ImageMagick may draw the picture labels a few pixels differ
 
 ## Known issues
 
-- The opening song isn't subtitled yet.
+- No lyrics were ever published for the opening song, so its subtitles are translated by ear.
 
 ## What is where
 
@@ -121,7 +126,7 @@ different version of ImageMagick may draw the picture labels a few pixels differ
 ## Credits
 
 - Translation, patch code and graphics: **moonanon**.
-- Title logo and labels drawn with [Comfortaa](src/font/comfortaa-OFL.txt), [Liberation Sans](src/font/liberation-OFL.txt)
+- Title logo, subtitles and labels drawn with [Nunito](src/font/nunito-OFL.txt), [Comfortaa](src/font/comfortaa-OFL.txt), [Liberation Sans](src/font/liberation-OFL.txt)
   and a few characters of [Noto Sans CJK](src/font/noto-sans-cjk-OFL.txt) (SIL Open Font License).
 
 *Princess Maker: Pocket Daisakusen* © 1998 Ninelives. *Princess Maker* © Gainax. This is an unofficial fan

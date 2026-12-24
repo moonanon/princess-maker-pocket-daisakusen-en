@@ -162,6 +162,23 @@ def write_file(f, lba, data):
         f.write(sector)
 
 
+def movie(f):
+    """The opening in English, if tools/movie/make.py has made it: its changed sectors, at their own places."""
+    made = "build/movie/OPENING.sectors"
+    if not os.path.exists(made):
+        print("the opening movie stays Japanese (tools/movie/make.py makes the English one)")
+        return
+    data = open(made, "rb").read()
+    for at in range(0, len(data), 4 + RAW):
+        lba = int.from_bytes(data[at : at + 4], "little")
+        f.seek(lba * RAW)
+        old = f.read(24)
+        assert old == data[at + 4 : at + 28], f"sector {lba} of the movie is not where it was"
+        f.seek(lba * RAW)
+        f.write(data[at + 4 : at + 4 + RAW])
+    print(f"the opening movie in English: {len(data) // (4 + RAW)} sectors")
+
+
 def main():
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
     check = "--check" in sys.argv
@@ -207,6 +224,7 @@ def main():
         write_file(f, lba, exe)
         for name, data in pacs.items():
             write_file(f, files[name][0], data)
+        movie(f)
 
     track2 = base.replace("(Track 1)", "(Track 2)")
     with open(OUT + ".cue", "w") as f:
