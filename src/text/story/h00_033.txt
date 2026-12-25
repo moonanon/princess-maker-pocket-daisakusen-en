@@ -688,7 +688,7 @@ $XASTART(19,6)
 $PAUSE
 $WIND(3)
 ;Young man
-You must be the new girl Lady Rose sent to work here.
+You must be the new girl Mrs. Rose sent to work here.
 $XASTART(35,12)
 $PAUSE
 ;Adochi
